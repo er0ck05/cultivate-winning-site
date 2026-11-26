@@ -28,19 +28,25 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 .cw-root [style*="padding: 96px 24px"]{padding-top:56px !important;padding-bottom:56px !important}
 }
 @media (prefers-reduced-motion: reduce){.cw-root *{animation:none !important;transition:none !important}}
+
+/* sticky top banner */
+.cw-topbar{position:sticky;top:0;z-index:1000;background:#0F1512;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+[id]{scroll-margin-top:120px}
 </style>
 
 </head>
 <body>
 <div class="cw-root" style="background: #0F1512; color: #EEF2EC; font-family: Manrope, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
+<div class="cw-topbar">
 <header style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<a href="index.html" style="display: flex; align-items: center"><img src="logo.png" alt="Cultivate Winning" style="height: 48px; width: auto; display: block"></a>
+<a href="index.html" style="display: flex; align-items: center"><img src="logo.png" alt="Cultivate Winning" style="height: 56px; width: auto; display: block"></a>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center">
-<a href="index.html" style="color: #9AA59E; font-size: 15px; font-weight: 500; text-decoration: none">← Home</a>
-<a href="book.html" style="color: #0F1512; background: #A6E06B; text-decoration: none; font-weight: 700; font-size: 15px; padding: 11px 20px; border-radius: 999px">Free game film review</a>
+<a href="index.html" style="color: #9AA59E; font-size: 17px; font-weight: 600; text-decoration: none">← Home</a>
+<a href="book.html" style="color: #0F1512; background: #A6E06B; text-decoration: none; font-weight: 700; font-size: 17px; padding: 11px 20px; border-radius: 999px">Free game film review</a>
 </div>
 </header>
+</div>
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 48px">
 <p class="cw-up" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.06em; color: #A6E06B">CASE STUDIES</p>

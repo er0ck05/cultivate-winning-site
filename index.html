@@ -45,15 +45,95 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 }
 @media (max-width: 400px){.cw-pipe{zoom:.54}}
 @media (prefers-reduced-motion: reduce){.cw-root *{animation:none !important;transition:none !important}}
+
+/* sticky top banner */
+.cw-topbar{position:sticky;top:0;z-index:1000;background:#0F1512;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+[id]{scroll-margin-top:120px}
+  .cw-wrap { max-width: 1200px; margin: 0 auto; padding: 120px 24px; }
+  .cw-eyebrow { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: rgb(166,224,107); margin: 0 0 18px; }
+  .cw-h2 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: clamp(38px, 5vw, 56px); line-height: 1.02; letter-spacing: -.015em; margin: 0 0 20px; }
+  .cw-h2 em { font-style: italic; color: rgb(166,224,107); }
+  .cw-body { font-family: Manrope, system-ui, sans-serif; font-size: 17px; line-height: 1.6; }
+
+  /* ---- Who it's for (dark) ---- */
+  .cw-who { background: rgb(15,21,18); color: rgb(238,242,236); }
+  .cw-who .cw-body { color: rgba(238,242,236,.72); max-width: 620px; }
+  .cw-who-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 48px; }
+  .cw-who-card { border: 1px solid rgba(238,242,236,.14); border-radius: 14px; padding: 28px; }
+  .cw-who-card h3 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 28px; margin: 0 0 8px; color: rgb(238,242,236); }
+  .cw-who-card p { margin: 0; color: rgba(238,242,236,.68); font-size: 15px; }
+  .cw-fit { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+  .cw-fit > div { border-radius: 14px; padding: 28px; }
+  .cw-fit .yes { background: rgba(166,224,107,.1); border: 1px solid rgba(166,224,107,.35); }
+  .cw-fit .no  { border: 1px dashed rgba(238,242,236,.2); }
+  .cw-fit h4 { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 400; margin: 0 0 14px; }
+  .cw-fit .yes h4 { color: rgb(166,224,107); }
+  .cw-fit .no h4 { color: rgba(238,242,236,.55); }
+  .cw-fit ul { margin: 0; padding-left: 18px; color: rgba(238,242,236,.82); font-size: 15px; line-height: 1.9; }
+
+  /* ---- About (cream) ---- */
+  .cw-about { background: rgb(244,239,227); color: rgb(24,32,27); }
+  .cw-about .cw-eyebrow { color: rgb(76,90,80); }
+  .cw-about .cw-h2 em { color: rgb(60,120,40); }
+  .cw-about-grid { display: grid; grid-template-columns: 380px 1fr; gap: 72px; align-items: center; }
+  .cw-photo { aspect-ratio: 4/5; border-radius: 18px; background: rgb(226,219,201); overflow: hidden; display: flex; align-items: center; justify-content: center; color: rgb(76,90,80); font-family: "JetBrains Mono", monospace; font-size: 12px; text-align: center; }
+  .cw-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .cw-about .cw-body { color: rgb(76,90,80); }
+  .cw-about .cw-body p { margin: 0 0 16px; }
+  .cw-about-stats { display: flex; gap: 40px; margin: 32px 0; padding-top: 28px; border-top: 1px solid rgba(24,32,27,.12); flex-wrap: wrap; }
+  .cw-about-stats b { display: block; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 40px; line-height: 1; color: rgb(24,32,27); }
+  .cw-about-stats span { font-size: 14px; color: rgb(76,90,80); }
+  .cw-link { display: inline-flex; align-items: center; gap: 10px; font-family: Manrope, sans-serif; font-weight: 700; font-size: 16px; color: rgb(24,32,27); text-decoration: none; border-bottom: 2px solid rgb(166,224,107); padding-bottom: 2px; }
+
+  /* ---- FAQ (dark) ---- */
+  .cw-faq { background: rgb(15,21,18); color: rgb(238,242,236); border-bottom: 1px solid rgba(238,242,236,.1); }
+  .cw-faq-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 72px; }
+  .cw-faq .cw-body { color: rgba(238,242,236,.68); }
+  .cw-faq details { border-top: 1px solid rgba(238,242,236,.14); }
+  .cw-faq details:last-child { border-bottom: 1px solid rgba(238,242,236,.14); }
+  .cw-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 0; font-family: Manrope, sans-serif; font-weight: 600; font-size: 18px; }
+  .cw-faq summary::-webkit-details-marker { display: none; }
+  .cw-faq summary::after { content: "+"; font-family: "JetBrains Mono", monospace; font-size: 22px; color: rgb(166,224,107); transition: transform .2s; flex-shrink: 0; }
+  .cw-faq details[open] summary::after { transform: rotate(45deg); }
+  .cw-faq details p { margin: 0 0 24px; max-width: 640px; color: rgba(238,242,236,.7); font-family: Manrope, sans-serif; font-size: 16px; line-height: 1.65; }
+
+  /* ---- Footer ---- */
+  .cw-footer { background: rgb(10,15,12); color: rgba(238,242,236,.7); font-family: Manrope, sans-serif; font-size: 15px; }
+  .cw-footer-top { max-width: 1200px; margin: 0 auto; padding: 72px 24px 48px; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 48px; }
+  .cw-footer img.cw-flogo { height: 48px; width: auto; margin-bottom: 16px; }
+  .cw-footer h4 { font-family: "JetBrains Mono", monospace; font-weight: 400; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: rgb(166,224,107); margin: 0 0 16px; }
+  .cw-footer ul { list-style: none; margin: 0; padding: 0; line-height: 2.1; }
+  .cw-footer a { color: rgba(238,242,236,.8); text-decoration: none; }
+  .cw-footer a:hover { color: rgb(166,224,107); }
+  .cw-social { display: flex; gap: 12px; margin-top: 20px; }
+  .cw-social a { width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(238,242,236,.2); display: flex; align-items: center; justify-content: center; transition: all .2s; }
+  .cw-social a:hover { background: rgb(166,224,107); border-color: rgb(166,224,107); }
+  .cw-social a:hover svg { fill: rgb(15,21,18); }
+  .cw-social svg { width: 18px; height: 18px; fill: rgb(238,242,236); }
+  .cw-footer-bottom { max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid rgba(238,242,236,.1); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: rgba(238,242,236,.5); }
+
+  /* ---- Mobile floating button ---- */
+  .cw-mobile-cta { display: none; }
+  @media (max-width: 700px) {
+    .cw-wrap { padding: 80px 20px; }
+    .cw-fit, .cw-about-grid, .cw-faq-grid, .cw-footer-top { grid-template-columns: 1fr; gap: 32px; }
+    .cw-about-grid .cw-photo { max-width: 320px; }
+    .cw-mobile-cta { display: flex; position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 999; justify-content: center; padding: 16px; border-radius: 999px; background: rgb(166,224,107); color: rgb(15,21,18); font-family: Manrope, sans-serif; font-weight: 700; font-size: 16px; text-decoration: none; box-shadow: 0 8px 28px rgba(0,0,0,.35); transform: translateY(120px); transition: transform .3s; }
+    .cw-mobile-cta.show { transform: none; }
+    /* hide the menu links on phones; logo + floating button do the work */
+    .cw-root header nav { display: none !important; }
+    [id] { scroll-margin-top: 84px; }
+  }
 </style>
 
 </head>
 <body>
 <div class="cw-root" style="background: #0F1512; color: #EEF2EC; font-family: Manrope, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
+<div class="cw-topbar">
 <header style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<a href="index.html" style="display: flex; align-items: center"><img src="logo.png" alt="Cultivate Winning" style="height: 48px; width: auto; display: block"></a>
-<nav style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 15px; font-weight: 500">
+<a href="index.html" style="display: flex; align-items: center"><img src="logo.png" alt="Cultivate Winning" style="height: 56px; width: auto; display: block"></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 17px; font-weight: 600">
 <a href="#program" class="cw-navlink" style="color: #9AA59E; text-decoration: none">The program</a>
 <a href="case-studies.html" class="cw-navlink" style="color: #9AA59E; text-decoration: none">Case studies</a>
 <a href="#pricing" class="cw-navlink" style="color: #9AA59E; text-decoration: none">Pricing</a>
@@ -61,6 +141,7 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 <a href="book.html" style="color: #0F1512; background: #A6E06B; text-decoration: none; font-weight: 700; padding: 11px 20px; border-radius: 999px">Free game film review</a>
 </nav>
 </header>
+</div>
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 120px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
 <div style="flex: 1 1 480px; min-width: 0">
@@ -205,6 +286,40 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 </div>
 </div>
 </div>
+</section>
+
+<section class="cw-who" id="who">
+  <div class="cw-wrap">
+    <p class="cw-eyebrow">Who it's for</p>
+    <h2 class="cw-h2">Owner-led teams that <em>already have the leads.</em></h2>
+    <p class="cw-body">I work with founders and owners running a sales team of 3 to 15 reps, where the calls are happening but too many end with "let me think about it."</p>
+
+    <div class="cw-who-grid">
+      <div class="cw-who-card"><h3>Home &amp; field services</h3><p>Moving, storage, waste, trades. Quotes, in-home visits and price objections.</p></div>
+      <div class="cw-who-card"><h3>B2B services</h3><p>Small teams selling to other businesses, where one rep's close rate moves the whole year.</p></div>
+      <div class="cw-who-card"><h3>SaaS &amp; startups</h3><p>Early sales teams that need a repeatable process before they hire more reps.</p></div>
+    </div>
+
+    <div class="cw-fit">
+      <div class="yes">
+        <h4>A good fit if</h4>
+        <ul>
+          <li>You have 3–15 people selling, including you</li>
+          <li>Leads are coming in, but close rates are flat</li>
+          <li>You can record calls, or are willing to start</li>
+          <li>You want your team closing without you on every deal</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h4>Probably not a fit if</h4>
+        <ul>
+          <li>You don't have leads yet and need lead generation</li>
+          <li>You want a script handed over, not coaching</li>
+          <li>Your reps won't make time for weekly sessions</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section id="program" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px">
@@ -408,6 +523,26 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 </div>
 </section>
 
+<section class="cw-about" id="about">
+  <div class="cw-wrap cw-about-grid">
+    <div class="cw-photo"><img src="eric.jpg" alt="Eric Larocque, sales coach at Cultivate Winning" width="530" height="662" loading="lazy"></div>
+    <div>
+      <p class="cw-eyebrow">Your coach</p>
+      <h2 class="cw-h2">Hi, I'm Eric. I've <em>sat in the seat</em> your reps are in.</h2>
+      <div class="cw-body">
+        <p>I spent seven years leading sales at a Western Canadian moving and storage company, growing it from $9M to $27M. I didn't do it by finding more leads. I did it by fixing what happened on the calls we already had.</p>
+        <p>The process I built there closed $50K deals in a single conversation and lifted our close rate from 17% to 38%. Now I bring that same process to owner-led teams, from my base in Kelowna.</p>
+      </div>
+      <div class="cw-about-stats">
+        <div><b>3X</b><span>revenue growth</span></div>
+        <div><b>80%</b><span>rep retention</span></div>
+        <div><b>30+</b><span>reps promoted to leaders</span></div>
+      </div>
+      <a class="cw-link" href="https://www.linkedin.com/in/eric-larocque/" target="_blank" rel="noopener">Connect with me on LinkedIn →</a>
+    </div>
+  </div>
+</section>
+
 <section id="pricing" style="border-top: 1px solid #24302A">
 <div style="max-width: 1200px; margin: 0 auto; padding: 120px 24px">
 <div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between">
@@ -508,6 +643,30 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 </div>
 </section>
 
+<section class="cw-faq" id="faq">
+  <div class="cw-wrap cw-faq-grid">
+    <div>
+      <p class="cw-eyebrow">Questions</p>
+      <h2 class="cw-h2">Before you <em>book.</em></h2>
+      <p class="cw-body">Don't see yours? Ask it on the free review call. That's what it's for.</p>
+    </div>
+    <div>
+      <details><summary>What happens on the free game film review?</summary>
+        <p>You send me two or three recorded sales calls ahead of time. On a 30-minute call, I walk you through where those deals slipped, why, and the first three things I'd fix. You keep the notes either way. No pitch unless you ask for one.</p></details>
+      <details><summary>What if my team doesn't record calls?</summary>
+        <p>That's common, and it's usually the first thing we change. Most phone and video tools can record with a setting switched on. For the free review, even one or two recordings from you is enough to start.</p></details>
+      <details><summary>Do you only work with teams in BC?</summary>
+        <p>No. I'm based in Kelowna, but coaching, training and call reviews all happen online, so I work with teams anywhere in Canada and the US.</p></details>
+      <details><summary>How much of my reps' time does this take?</summary>
+        <p>About two hours a week: one team training session, plus short one-on-ones and AI roleplay practice between calls. It's built around their selling schedule, not on top of it.</p></details>
+      <details><summary>How does the 90-day guarantee work?</summary>
+        <p>In week one we set your baseline from your own CRM or sales numbers. After 90 days, if your team hasn't improved close rate, deals closed or revenue, I refund every dollar. It applies when your reps attend sessions and complete their practice.</p></details>
+      <details><summary>Will this work for my industry?</summary>
+        <p>The teams I've coached sold moving services, waste management, SaaS and B2B services. The fundamentals of discovery, showing the cost of the problem and asking for the decision hold across industries. The playbook gets written around what your buyers actually say.</p></details>
+    </div>
+  </div>
+</section>
+
 <section id="book" style="max-width: 1200px; margin: 0 auto; padding: 140px 24px 120px">
 <h2 class="cw-reveal" style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(48px, 7vw, 96px); line-height: 0.98; letter-spacing: -0.02em; max-width: 13ch">Let's watch the <em style="color: #A6E06B">film.</em></h2>
 <p class="cw-reveal" style="margin: 24px 0 0; font-size: 19px; color: #B4BDB6; max-width: 34rem">Book a free 30-minute game film review of your team's calls. No pitch unless you want one.</p>
@@ -517,11 +676,44 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 </div>
 </section>
 
-<footer style="border-top: 1px solid #24302A">
-<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: 14px; color: #7F8C84">
-<div style="display: flex; align-items: center; gap: 14px"><img src="logo.png" alt="Cultivate Winning" style="height: 32px; width: auto; display: block"><span>Kelowna, British Columbia</span></div>
-<div>© 2026</div>
-</div>
+<footer class="cw-footer">
+  <div class="cw-footer-top">
+    <div>
+      <img class="cw-flogo" src="logo.png" alt="Cultivate Winning">
+      <p style="margin:0;max-width:320px;">Sales coaching for owner-led teams. Better calls, not more leads.</p>
+      <div class="cw-social">
+        <a href="https://www.linkedin.com/in/eric-larocque/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="mailto:eric@cultivatewinning.com" aria-label="Email">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg>
+        </a>
+        <a href="book.html" aria-label="Book a call">
+          <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM7 12h5v5H7z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="#program">The program</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <ul>
+        <li><a href="book.html">Book a free game film review</a></li>
+        <li><a href="mailto:eric@cultivatewinning.com">eric@cultivatewinning.com</a></li>        <li>Kelowna, British Columbia</li>
+      </ul>
+    </div>
+  </div>
+  <div class="cw-footer-bottom">
+    <span>© 2026 Cultivate Winning. All rights reserved.</span>
+    <span>Kelowna, British Columbia</span>  </div>
 </footer>
 
 </div>
@@ -542,6 +734,21 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
   paint();
   setInterval(function () { t = t >= 12 ? 0 : t + 1; paint(); }, 1100);
 })();
+</script>
+<a class="cw-mobile-cta" href="book.html">Book your free game film review</a>
+<script>
+  // Show the floating button after scrolling past the hero; hide it at the final booking section
+  (function () {
+    var btn = document.querySelector('.cw-mobile-cta');
+    var book = document.getElementById('book');
+    function update() {
+      var pastHero = window.scrollY > 600;
+      var atBook = book && book.getBoundingClientRect().top < window.innerHeight * 0.8;
+      btn.classList.toggle('show', pastHero && !atBook);
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
 </script>
 </body>
 </html>
