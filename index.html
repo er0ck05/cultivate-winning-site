@@ -75,8 +75,8 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
   .cw-about { background: rgb(244,239,227); color: rgb(24,32,27); }
   .cw-about .cw-eyebrow { color: rgb(76,90,80); }
   .cw-about .cw-h2 em { color: rgb(60,120,40); }
-  .cw-about-grid { display: grid; grid-template-columns: 380px 1fr; gap: 72px; align-items: center; }
-  .cw-photo { aspect-ratio: 4/5; border-radius: 18px; background: rgb(226,219,201); overflow: hidden; display: flex; align-items: center; justify-content: center; color: rgb(76,90,80); font-family: "JetBrains Mono", monospace; font-size: 12px; text-align: center; }
+  .cw-about-grid { display: grid; grid-template-columns: 440px 1fr; gap: 64px; align-items: center; }
+  .cw-photo { aspect-ratio: 1320/1451; border-radius: 18px; background: rgb(226,219,201); overflow: hidden; display: flex; align-items: center; justify-content: center; color: rgb(76,90,80); font-family: "JetBrains Mono", monospace; font-size: 12px; text-align: center; }
   .cw-photo img { width: 100%; height: 100%; object-fit: cover; }
   .cw-about .cw-body { color: rgb(76,90,80); }
   .cw-about .cw-body p { margin: 0 0 16px; }
@@ -122,7 +122,7 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
   @media (max-width: 700px) {
     .cw-wrap { padding: 80px 20px; }
     .cw-fit, .cw-about-grid, .cw-faq-grid, .cw-footer-top { grid-template-columns: 1fr; gap: 32px; }
-    .cw-about-grid .cw-photo { max-width: 320px; }
+    .cw-about-grid .cw-photo { max-width: 100%; }
     .cw-mobile-cta { display: flex; position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 999; justify-content: center; padding: 16px; border-radius: 999px; background: rgb(166,224,107); color: rgb(15,21,18); font-family: Manrope, sans-serif; font-weight: 700; font-size: 16px; text-decoration: none; box-shadow: 0 8px 28px rgba(0,0,0,.35); transform: translateY(120px); transition: transform .3s; }
     .cw-mobile-cta.show { transform: none; }
     /* hide the menu links on phones; logo + floating button do the work */
@@ -535,7 +535,7 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 
 <section class="cw-about" id="about">
   <div class="cw-wrap cw-about-grid">
-    <div class="cw-photo"><img src="eric.jpg" alt="Eric Larocque, sales coach at Cultivate Winning" width="530" height="662" loading="lazy"></div>
+    <div class="cw-photo"><img src="eric.jpg" alt="Eric Larocque, sales coach at Cultivate Winning" width="1320" height="1451" loading="lazy"></div>
     <div>
       <p class="cw-eyebrow">Your coach</p>
       <h2 class="cw-h2">Hi, I'm Eric. I've <em>sat in the seat</em> your reps are in.</h2>
