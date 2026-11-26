@@ -114,6 +114,11 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 
   /* ---- Mobile floating button ---- */
   .cw-mobile-cta { display: none; }
+  .cw-burger { display: none; width: 44px; height: 44px; align-items: center; justify-content: center; flex-direction: column; gap: 5px; background: none; border: 1px solid #24302A; border-radius: 10px; cursor: pointer; padding: 0; }
+  .cw-burger span { display: block; width: 20px; height: 2px; background: #EEF2EC; border-radius: 2px; transition: transform .25s, opacity .25s; }
+  header.cw-open .cw-burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  header.cw-open .cw-burger span:nth-child(2) { opacity: 0; }
+  header.cw-open .cw-burger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
   @media (max-width: 700px) {
     .cw-wrap { padding: 80px 20px; }
     .cw-fit, .cw-about-grid, .cw-faq-grid, .cw-footer-top { grid-template-columns: 1fr; gap: 32px; }
@@ -121,7 +126,11 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
     .cw-mobile-cta { display: flex; position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 999; justify-content: center; padding: 16px; border-radius: 999px; background: rgb(166,224,107); color: rgb(15,21,18); font-family: Manrope, sans-serif; font-weight: 700; font-size: 16px; text-decoration: none; box-shadow: 0 8px 28px rgba(0,0,0,.35); transform: translateY(120px); transition: transform .3s; }
     .cw-mobile-cta.show { transform: none; }
     /* hide the menu links on phones; logo + floating button do the work */
+    .cw-burger { display: flex !important; }
     .cw-root header nav { display: none !important; }
+    .cw-root header.cw-open nav { display: flex !important; flex-direction: column !important; align-items: stretch !important; gap: 0 !important; width: 100%; padding: 4px 0 8px; }
+    .cw-root header.cw-open .cw-navlink { display: block !important; font-size: 18px !important; color: #EEF2EC !important; padding: 14px 0; border-bottom: 1px solid #24302A; }
+    .cw-root header.cw-open nav a:last-child { margin-top: 16px; text-align: center; }
     [id] { scroll-margin-top: 84px; }
   }
 </style>
@@ -133,7 +142,8 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
 <div class="cw-topbar">
 <header style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <a href="index.html" style="display: flex; align-items: center"><img src="logo.png" alt="Cultivate Winning" style="height: 56px; width: auto; display: block"></a>
-<nav style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 17px; font-weight: 600">
+<button class="cw-burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav id="cw-menu" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 17px; font-weight: 600">
 <a href="#program" class="cw-navlink" style="color: #9AA59E; text-decoration: none">The program</a>
 <a href="case-studies.html" class="cw-navlink" style="color: #9AA59E; text-decoration: none">Case studies</a>
 <a href="#pricing" class="cw-navlink" style="color: #9AA59E; text-decoration: none">Pricing</a>
@@ -748,6 +758,21 @@ a{color:#EEF2EC}a:hover{color:#FFFFFF}
     }
     window.addEventListener('scroll', update, { passive: true });
     update();
+  })();
+</script>
+<script>
+  // Phone menu: open/close the links from the top banner
+  (function () {
+    var header = document.querySelector('.cw-root header');
+    var btn = document.querySelector('.cw-burger');
+    if (!header || !btn) return;
+    function set(open) {
+      header.classList.toggle('cw-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    btn.addEventListener('click', function () { set(!header.classList.contains('cw-open')); });
+    header.querySelectorAll('nav a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
   })();
 </script>
 </body>
