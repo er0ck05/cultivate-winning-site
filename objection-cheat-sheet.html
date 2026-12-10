@@ -52,24 +52,24 @@ a{color:#111}a:hover{color:#000}
 <div style="display: flex; align-items: center; gap: 20px"><a class="back hidesm" href="resources.html">← All resources</a><a class="btn" href="book.html" style="background: #fff; color: #111; padding: 11px 16px; font-size: 15px; white-space: nowrap">Book a free review</a></div>
 </div>
 </header>
-<section class="hero" style="background: var(--p); border-bottom: 2px solid #111; padding: 64px 0 72px; color: #fff">
-<div class="wrap" style="display: flex; flex-direction: column; align-items: flex-start; gap: 18px">
+<section class="hero" style="background: var(--p); border-bottom: 2px solid #111; padding: 64px 0 72px; color: #fff; text-align: center">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; gap: 18px">
 <span class="pill" style="background: #fff; transform: rotate(-2deg)">Free resource · Objections</span>
 <h1 style="color: #fff; font-size: 54px; line-height: 1.06; max-width: 860px">What to say when they say "let me think about it"</h1>
-<p style="margin: 0; max-width: 640px; font-size: 19px; color: #F1F5EC">Five objections your reps hear every week, what they really mean, and what to say instead of caving on price.</p>
+<p style="margin: 0 auto; max-width: 640px; font-size: 19px; color: #F1F5EC">Five objections your reps hear every week, what they really mean, and what to say instead of caving on price.</p>
 </div>
 </section>
-<section style="padding: 56px 0 0"><div class="wrap" style="max-width: 860px">
-<form class="card rgate" data-resource="What to say when they say &quot;let me think about it&quot;" style="padding: 28px; display: flex; flex-direction: column; gap: 16px">
-<div><h2 class="h2" style="font-size: 30px">Get it free</h2><p style="margin: 6px 0 0; color: #3A4236">Enter your name and email to open the full objections guide and download the PDF.</p></div>
+<section style="padding: 64px 0"><div class="wrap" style="max-width: 680px">
+<form class="card rgate" data-resource="What to say when they say &quot;let me think about it&quot;" style="padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<div style="text-align: center"><h2 class="h2" style="font-size: 32px">Get it free</h2><p style="margin: 8px auto 0; max-width: 460px; color: #3A4236">Enter your name and email to open the full objections guide and download the PDF.</p></div>
 <div class="g2" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: 14px">First name<input name="first_name" required="" autocomplete="given-name" style="font: 16px 'DM Sans', sans-serif; padding: 13px 14px; border: 2px solid #111; border-radius: 10px; background: #fff"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: 14px">Last name<input name="last_name" required="" autocomplete="family-name" style="font: 16px 'DM Sans', sans-serif; padding: 13px 14px; border: 2px solid #111; border-radius: 10px; background: #fff"></label>
 </div>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: 14px">Work email<input name="email" type="email" required="" autocomplete="email" style="font: 16px 'DM Sans', sans-serif; padding: 13px 14px; border: 2px solid #111; border-radius: 10px; background: #fff"></label>
 <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #3A4236"><input name="tips" type="checkbox" value="yes" style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #2F7D45">Send me occasional sales coaching tips. You can unsubscribe anytime.</label>
-<button class="btn" type="submit" style="align-self: flex-start; background: var(--p); color: #fff; cursor: pointer">Get the free guide</button>
-<p class="rmsg" style="margin: 0; font-size: 14px; color: #8E1B12"></p>
+<button class="btn" type="submit" style="align-self: stretch; text-align: center; background: var(--p); color: #fff; cursor: pointer">Get the free guide</button>
+<p class="rmsg" style="margin: 0; font-size: 14px; color: #8E1B12; text-align: center"></p>
 </form>
 </div></section>
 <div class="gated">
@@ -118,7 +118,7 @@ a{color:#111}a:hover{color:#000}
   var msg = form.querySelector('.rmsg');
   function unlock(first) {
     document.body.classList.remove('locked');
-    form.innerHTML = '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px"><div><div style="font:800 26px/1.15 Poppins,sans-serif">' + (first ? 'Thanks ' + first.replace(/[<>&"]/g, '') + ', it’s all yours.' : 'It’s all yours.') + '</div><p style="margin:6px 0 0;color:#3A4236">Scroll down to read it, or grab the PDF for your team.</p></div><a class="btn" href="' + PDF + '" download style="background:#2F7D45;color:#fff">Download the PDF</a></div>';
+    form.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px"><div><div style="font:800 26px/1.15 Poppins,sans-serif">' + (first ? 'Thanks ' + first.replace(/[<>&"]/g, '') + ', it’s all yours.' : 'It’s all yours.') + '</div><p style="margin:6px 0 0;color:#3A4236">Scroll down to read it, or grab the PDF for your team.</p></div><a class="btn" href="' + PDF + '" download style="background:#2F7D45;color:#fff">Download the PDF</a></div>';
   }
   var saved = null; try { saved = localStorage.getItem(SAVED); } catch (e) {}
   if (saved !== null) { unlock(saved); return; }
