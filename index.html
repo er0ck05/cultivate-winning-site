@@ -61,6 +61,29 @@ a{color:#111}a:hover{color:#000}
 .bt .ticker{animation:bt-tick 32s linear infinite}
 .bt .ticker:hover{animation-play-state:paused}
 @keyframes bt-tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.fl h2{font-family:Poppins,system-ui,sans-serif;font-weight:800;letter-spacing:-0.02em;margin:0;color:#111}
+.fl .pill{display:inline-block;font:700 12px/1 'DM Sans',sans-serif;letter-spacing:.04em;text-transform:uppercase;background:#A6E06B;color:#111;border:2px solid #111;border-radius:999px;padding:7px 14px;box-shadow:3px 3px 0 #111}
+.fl .stage{position:relative;width:1320px;height:640px;margin:0 auto;border:2px solid #111;border-radius:18px;box-shadow:8px 8px 0 #111;background-color:#FBFCF8;background-image:radial-gradient(#C9D1C0 1.2px,transparent 1.2px);background-size:22px 22px;overflow:hidden}
+.fl .node{position:absolute;box-sizing:border-box;background:#fff;border:2.5px solid #111;border-radius:14px;box-shadow:5px 5px 0 #111;display:flex;align-items:center;gap:12px;padding:12px 14px}
+.fl .ico{flex:none;width:44px;height:44px;border-radius:10px;border:2px solid #111;display:flex;align-items:center;justify-content:center}
+.fl .t{font:700 16px/1.2 'DM Sans',sans-serif;color:#111}
+.fl .s{font:500 13px/1.3 'DM Sans',sans-serif;color:#4A4F47;margin-top:2px}
+.fl .tag{position:absolute;top:-11px;left:12px;font:700 10px/1 'DM Sans',sans-serif;letter-spacing:.05em;text-transform:uppercase;background:#111;color:#fff;border-radius:999px;padding:4px 8px}
+.fl .port{position:absolute;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:#fff;border:2.5px solid #111;box-sizing:border-box}
+.fl .port.l{left:-7px}.fl .port.r{right:-7px}
+.fl .dot{position:absolute;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#A6E06B;border:2px solid #111;box-sizing:border-box;offset-rotate:0deg;animation:fl-run 2.6s linear infinite}
+.fl .dot.slow{animation-duration:5s}
+@keyframes fl-run{from{offset-distance:0%}to{offset-distance:100%}}
+.fl .hand{font-family:Caveat,cursive;font-weight:700}
+@media (prefers-reduced-motion:reduce){.fl .dot{animation:none;display:none}}
+.bt .fl .mnode{box-sizing:border-box;background:#fff;border:2.5px solid #111;border-radius:14px;box-shadow:5px 5px 0 #111;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.bt .fl .mwire{position:relative;width:3px;height:34px;background:#111;margin:0 auto}
+.bt .fl .mdot{position:absolute;left:50%;top:0;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#A6E06B;border:2px solid #111;box-sizing:border-box;animation:fl-drop 1.6s linear infinite}
+@keyframes fl-drop{from{top:-6px}to{top:28px}}
+.bt .flm{display:none;max-width:420px;margin:0 auto}
+@media (max-width:1399px){.bt .fl .stage{zoom:.78}}
+@media (max-width:1100px){.bt .flwrap{display:none}.bt .flm{display:block}}
+@media (prefers-reduced-motion:reduce){.bt .fl .mdot{animation:none;display:none}}
 @media (prefers-reduced-motion:reduce){.bt *{transition:none !important}.bt .ticker{animation:none}}
 </style>
 
@@ -259,41 +282,115 @@ a{color:#111}a:hover{color:#000}
 </div>
 </section>
 
-<section id="process" class="sec">
-<div class="wrap" style="max-width: 1240px">
-<div class="head"><span class="pill">Process</span><h2>How it works</h2><p>From the first call review to a team that closes like your best rep, in 90 days.</p></div>
-<div class="flow" style="position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; align-items: stretch">
-<div class="fline" style="position: absolute; left: 4%; right: 4%; top: 46px; border-top: 3px dashed #111"></div>
-<div class="fstep card" style="position: relative; padding: 22px 20px; background: #fff; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M10 9l5 3-5 3z"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #D7DDD0">1</span></div>
-<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Free · 30 min</span>
-<h3 style="font-size: 20px; line-height: 1.2">Game film review</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">Send 2–3 recorded calls. I show you where deals slip and the first three things I'd fix.</p>
+<section id="process" class="sec fl">
+<div style="padding: 0 24px">
+<div class="head"><span class="pill">How it works</span><h2>Your sales coaching, running like a system</h2><p>Every call feeds the next round of coaching. That's why the results keep climbing instead of fading a month after the training.</p></div>
+<div class="flwrap">
+<div class="stage">
+<svg width="1320" height="640" viewBox="0 0 1320 640" aria-hidden="true" style="position: absolute; inset: 0">
+<g fill="none" stroke="#111" stroke-width="3" stroke-linecap="round">
+<path d="M190 320 C215 320 220 320 245 320"></path>
+<path d="M425 320 C450 320 455 320 480 320"></path>
+<path d="M660 320 C700 320 690 150 730 150"></path>
+<path d="M660 320 C690 320 700 320 730 320"></path>
+<path d="M660 320 C700 320 690 490 730 490"></path>
+<path d="M930 150 C970 150 950 320 990 320"></path>
+<path d="M930 320 C960 320 960 320 990 320"></path>
+<path d="M930 490 C970 490 950 320 990 320"></path>
+<path d="M1160 320 C1170 320 1170 320 1180 320"></path>
+<path d="M1075 370 C1075 610 335 610 335 370" stroke-dasharray="9 9"></path>
+</g>
+</svg>
+
+<span class="dot" style="offset-path: path('M190 320 C215 320 220 320 245 320')"></span>
+<span class="dot" style="offset-path: path('M425 320 C450 320 455 320 480 320')"></span>
+<span class="dot" style="offset-path: path('M660 320 C700 320 690 150 730 150')"></span>
+<span class="dot" style="offset-path: path('M660 320 C690 320 700 320 730 320'); animation-delay: .4s"></span>
+<span class="dot" style="offset-path: path('M660 320 C700 320 690 490 730 490'); animation-delay: .8s"></span>
+<span class="dot" style="offset-path: path('M930 150 C970 150 950 320 990 320'); animation-delay: 1.2s"></span>
+<span class="dot" style="offset-path: path('M930 320 C960 320 960 320 990 320'); animation-delay: 1.6s"></span>
+<span class="dot" style="offset-path: path('M930 490 C970 490 950 320 990 320'); animation-delay: 2s"></span>
+<span class="dot slow" style="offset-path: path('M1075 370 C1075 610 335 610 335 370')"></span>
+<span class="dot slow" style="offset-path: path('M1075 370 C1075 610 335 610 335 370'); animation-delay: 2.5s"></span>
+
+<div class="node" style="left: 20px; top: 272px; width: 170px; height: 96px; border-radius: 40px 14px 14px 40px">
+<span class="tag">Start</span>
+<span class="ico" style="background: #EEF6E4; border-radius: 50%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span>
+<div><div class="t">Your team's calls</div><div class="s">Recorded every day</div></div>
+<span class="port r"></span>
 </div>
-<div class="fstep card" style="position: relative; padding: 22px 20px; background: #fff; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"></path><path d="M8 12h8M8 16h6"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #D7DDD0">2</span></div>
-<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Weeks 1–2</span>
-<h3 style="font-size: 20px; line-height: 1.2">Build the playbook</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">Discovery questions, objection handling and the close, written from your own calls.</p>
+
+<div class="node" style="left: 245px; top: 272px; width: 180px; height: 96px">
+<span class="tag">Step 1</span><span class="port l"></span>
+<span class="ico" style="background: #FDE7E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M10 9l5 3-5 3z"></path></svg></span>
+<div><div class="t">Game film review</div><div class="s">Find where deals slip</div></div>
+<span class="port r"></span>
 </div>
-<div class="fstep card" style="position: relative; padding: 22px 20px; background: #fff; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #D7DDD0">3</span></div>
-<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Every week</span>
-<h3 style="font-size: 20px; line-height: 1.2">Team training</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">One session a week on the skill that moves your numbers most, using your real calls.</p>
+
+<div class="node" style="left: 480px; top: 272px; width: 180px; height: 96px">
+<span class="tag">Step 2</span><span class="port l"></span>
+<span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"></path><path d="M8 12h8M8 16h6"></path></svg></span>
+<div><div class="t">Build the playbook</div><div class="s">From your own calls</div></div>
+<span class="port r"></span>
 </div>
-<div class="fstep card" style="position: relative; padding: 22px 20px; background: #fff; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #D7DDD0">4</span></div>
-<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Weeks 2–12</span>
-<h3 style="font-size: 20px; line-height: 1.2">1-on-1s + AI practice</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">Every rep gets fixes from their own calls, then rehearses tough buyers with AI roleplay.</p>
+
+<div class="node" style="left: 730px; top: 108px; width: 200px; height: 84px">
+<span class="port l"></span>
+<span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4"></path></svg></span>
+<div><div class="t">Weekly team training</div><div class="s">One skill a week</div></div>
+<span class="port r"></span>
 </div>
-<div class="fstep card" style="position: relative; padding: 22px 20px; background: #A6E06B; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #fff; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #111">5</span></div>
-<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Day 90</span>
-<h3 style="font-size: 20px; line-height: 1.2">Results check</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">We compare against your week-one baseline. No improvement, you get your money back.</p>
+<div class="node" style="left: 730px; top: 278px; width: 200px; height: 84px">
+<span class="tag">Step 3</span><span class="port l"></span>
+<span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"></path></svg></span>
+<div><div class="t">1-on-1 coaching</div><div class="s">Fixes from their calls</div></div>
+<span class="port r"></span>
 </div>
+<div class="node" style="left: 730px; top: 448px; width: 200px; height: 84px">
+<span class="port l"></span>
+<span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"></rect><path d="M12 4v4M9 13h.01M15 13h.01M3 13v2M21 13v2"></path></svg></span>
+<div><div class="t">AI roleplay</div><div class="s">Practise tough buyers</div></div>
+<span class="port r"></span>
+</div>
+
+<div class="node" style="left: 990px; top: 272px; width: 170px; height: 96px">
+<span class="tag">Step 4</span><span class="port l"></span>
+<span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17a8 8 0 1 1 16 0"></path><path d="M12 17l4-5"></path></svg></span>
+<div><div class="t">Call scoring</div><div class="s">Every call graded</div></div>
+<span class="port r"></span>
+</div>
+
+<div class="node" style="left: 1180px; top: 250px; width: 124px; height: 140px; flex-direction: column; align-items: flex-start; gap: 6px; background: #A6E06B">
+<span class="tag">Result</span><span class="port l"></span>
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg>
+<div class="t" style="font-size: 15px">More deals closed on the first call</div>
+</div>
+
+<div style="position: absolute; left: 520px; top: 566px; display: flex; align-items: center; gap: 8px; background: #111; color: #fff; border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 700">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A6E06B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path><path d="M3 21v-5h5"></path></svg>
+Every week: new calls, new film, new coaching
+</div>
+
+<span class="hand" style="position: absolute; left: 36px; top: 40px; font-size: 28px; color: #2F7D45; transform: rotate(-3deg)">it doesn't stop after the workshop ↘</span>
+</div>
+</div>
+<div class="flm">
+<div class="mnode" style=""><span class="tag" style="position: static; align-self: flex-start">Start</span><div style="display: flex; align-items: center; gap: 12px"><span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span><div><div class="t">Your team's calls</div><div class="s">Recorded every day</div></div></div></div>
+<div class="mwire"><span class="mdot"></span></div>
+<div class="mnode" style=""><span class="tag" style="position: static; align-self: flex-start">Step 1</span><div style="display: flex; align-items: center; gap: 12px"><span class="ico" style="background: #FDE7E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M10 9l5 3-5 3z"></path></svg></span><div><div class="t">Game film review</div><div class="s">Find where deals slip</div></div></div></div>
+<div class="mwire"><span class="mdot"></span></div>
+<div class="mnode" style=""><span class="tag" style="position: static; align-self: flex-start">Step 2</span><div style="display: flex; align-items: center; gap: 12px"><span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"></path><path d="M8 12h8M8 16h6"></path></svg></span><div><div class="t">Build the playbook</div><div class="s">From your own calls</div></div></div></div>
+<div class="mwire"><span class="mdot"></span></div>
+<div class="mnode"><span class="tag" style="position: static; align-self: flex-start">Step 3 · every week</span>
+<div style="display: flex; align-items: center; gap: 12px"><span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4"></path></svg></span><div><div class="t">Weekly team training</div><div class="s">One skill a week</div></div></div>
+<div style="display: flex; align-items: center; gap: 12px; border-top: 2px dashed #E1E6DA; padding-top: 10px"><span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"></path></svg></span><div><div class="t">1-on-1 coaching</div><div class="s">Fixes from their calls</div></div></div>
+<div style="display: flex; align-items: center; gap: 12px; border-top: 2px dashed #E1E6DA; padding-top: 10px"><span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"></rect><path d="M12 4v4M9 13h.01M15 13h.01M3 13v2M21 13v2"></path></svg></span><div><div class="t">AI roleplay</div><div class="s">Practise tough buyers</div></div></div>
+</div>
+<div class="mwire"><span class="mdot"></span></div>
+<div class="mnode" style=""><span class="tag" style="position: static; align-self: flex-start">Step 4</span><div style="display: flex; align-items: center; gap: 12px"><span class="ico" style="background: #EEF6E4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17a8 8 0 1 1 16 0"></path><path d="M12 17l4-5"></path></svg></span><div><div class="t">Call scoring</div><div class="s">Every call graded</div></div></div></div>
+<div class="mwire"><span class="mdot"></span></div>
+<div class="mnode" style="background: #A6E06B"><span class="tag" style="position: static; align-self: flex-start">Result</span><div class="t" style="font-size: 18px">More deals closed on the first call</div></div>
+<div style="display: flex; justify-content: center; margin-top: 18px"><span style="display: inline-flex; align-items: center; gap: 8px; background: #111; color: #fff; border-radius: 999px; padding: 8px 14px; font-size: 13px; font-weight: 700">↻ Every week: new calls, new film, new coaching</span></div>
 </div>
 <div style="display: flex; justify-content: center; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 48px">
 <a class="btn" href="book.html" style="background: var(--p); color: #fff">Start with step 1, it's free</a>
