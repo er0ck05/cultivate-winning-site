@@ -10,78 +10,89 @@
 <meta property="og:description" content="Book a free 30-minute game film review of your sales team's calls.">
 <meta property="og:image" content="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;family=Caveat:wght@600;700&amp;display=swap">
 <style>
-body{margin:0;background:#0F1512}
-a{color:#EEF2EC}a:hover{color:#FFFFFF}
-.cw-day{transition:background-color .2s ease,color .2s ease,transform .2s ease}
-.cw-day:hover{background:#A6E06B !important;color:#0F1512 !important;transform:translateY(-1px)}
-.cw-root a{transition:filter .2s ease}
-.cw-root a:hover{filter:brightness(1.06)}
-@media (max-width: 700px){
-.cw-root main{padding-top:16px !important;padding-bottom:64px !important;gap:40px !important}
-.cw-root header img{height:38px !important}
-.cw-bookcard{padding:20px 16px !important}
-.cw-day{height:40px !important;font-size:14px !important}
+body{margin:0;background:#F6F8F1}
+a{color:#111}a:hover{color:#000}
+.bt h1,.bt h2,.bt h3{font-family:Poppins,system-ui,sans-serif;font-weight:800;letter-spacing:-0.02em;margin:0;color:#111}
+.bt .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.bt .pill{display:inline-block;font:700 12px/1 'DM Sans',sans-serif;letter-spacing:.04em;text-transform:uppercase;background:#A6E06B;color:#111;border:2px solid #111;border-radius:999px;padding:7px 14px;box-shadow:3px 3px 0 #111}
+.bt .card{background:#fff;border:2px solid #111;border-radius:10px;box-shadow:6px 6px 0 #111}
+.bt .btn{display:inline-block;font:700 16px/1 'DM Sans',sans-serif;text-decoration:none;border:2px solid #111;border-radius:10px;padding:15px 22px;box-shadow:4px 4px 0 #111;transition:transform .15s ease,box-shadow .15s ease}
+.bt .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #111}
+.bt .hand{font-family:Caveat,cursive;font-weight:700}
+.bt .back{color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.bt .back:hover{color:#fff;text-decoration:underline}
+.bt .day{height:46px;display:flex;align-items:center;justify-content:center;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .15s ease}
+.bt .day:hover{transform:translate(-1px,-1px)}
+@media (max-width:860px){
+.bt .bookgrid{grid-template-columns:minmax(0,1fr) !important;gap:22px !important}
+.bt .bookhead{display:contents !important}
+.bt .bcal{order:1;margin:10px 0 18px}
+.bt .bookhead>.pill{justify-self:start}
+.bt .bsteps{order:2;margin-top:0 !important}
+.bt .bquote{order:3}
+.bt .bookhead h1{font-size:40px !important}
+.bt .bookmain{padding-top:40px !important;padding-bottom:64px !important}
+.bt .cw-bookcard{padding:20px 16px !important}
+.bt .day{height:40px;font-size:14px}
 }
-@media (prefers-reduced-motion: reduce){.cw-root *{transition:none !important}}
-
-/* sticky top banner */
-.cw-topbar{position:sticky;top:0;z-index:1000;background:#0F1512;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-[id]{scroll-margin-top:120px}
+@media (prefers-reduced-motion:reduce){.bt *{transition:none !important}}
 </style>
 
 </head>
 <body>
-<div class="cw-root" style="background: #0F1512; color: #EEF2EC; font-family: Manrope, system-ui, sans-serif; font-size: 17px; line-height: 1.6; min-height: 100vh">
+<div class="bt" style="--p: #2F7D45; background: #F6F8F1; color: #111; font-family: 'DM Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.6; min-height: 100vh">
 
-<div class="cw-topbar">
-<header style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<a href="index.html" style="display: flex; align-items: center"><img src="logo.png" alt="Cultivate Winning" style="height: 56px; width: auto; display: block"></a>
-<a href="index.html" style="color: #9AA59E; font-size: 17px; font-weight: 600; text-decoration: none">← Back to home</a>
+<header style="position: sticky; top: 0; z-index: 10; background: var(--p); border-bottom: 2px solid #111">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 14px; padding-bottom: 14px">
+<a href="index.html" style="display: flex; align-items: center"><img src="logo.png" alt="Cultivate Winning" style="height: 44px; width: auto; display: block"></a>
+<a class="back" href="index.html">← Back to home</a>
+</div>
 </header>
+
+<main class="bookmain wrap" style="padding-top: 64px; padding-bottom: 104px">
+<div class="bookgrid" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 56px; align-items: start">
+
+<div class="bookhead" style="display: flex; flex-direction: column; gap: 22px">
+<span class="pill" style="align-self: flex-start; transform: rotate(-2deg)">Free · 30 minutes · Zoom</span>
+<h1 style="font-size: 54px; line-height: 1.08">Book your free <span style="display: inline-block; background: #A6E06B; border: 2px solid #111; border-radius: 12px; padding: 0 12px; box-shadow: 5px 5px 0 #111; transform: rotate(-1.5deg); margin: 4px 0">game film</span> review</h1>
+<p style="margin: 0; font-size: 19px; color: #3A4236; max-width: 32rem">Pick a time that works. I'll review a few of your team's sales calls and show you exactly where deals are slipping. No pitch unless you want one.</p>
+
+<div class="bsteps" style="display: flex; flex-direction: column; gap: 14px; margin-top: 6px">
+<div class="card" style="display: flex; gap: 16px; padding: 18px 20px; align-items: flex-start"><span style="flex: none; width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Poppins, sans-serif">1</span><div><div style="font-weight: 700">Before the call</div><div style="font-size: 15px; color: #3A4236">Send 2–3 recorded sales calls, or just walk me through how a typical deal goes.</div></div></div>
+<div class="card" style="display: flex; gap: 16px; padding: 18px 20px; align-items: flex-start"><span style="flex: none; width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Poppins, sans-serif">2</span><div><div style="font-weight: 700">On the call</div><div style="font-size: 15px; color: #3A4236">I show you where your reps are losing deals: discovery, the gap, objections and the close.</div></div></div>
+<div class="card" style="display: flex; gap: 16px; padding: 18px 20px; align-items: flex-start; background: #A6E06B"><span style="flex: none; width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; background: #fff; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Poppins, sans-serif">3</span><div><div style="font-weight: 700">You leave with</div><div style="font-size: 15px; color: #2A3326">The first three things I'd fix, whether we work together or not.</div></div></div>
 </div>
 
-<main style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 120px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
-
-<div style="flex: 1 1 420px; min-width: 0">
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.06em; color: #A6E06B">FREE · 30 MINUTES · ZOOM</p>
-<h1 style="margin: 18px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(44px, 5.6vw, 76px); line-height: 1; letter-spacing: -0.02em">Book your free <em style="color: #A6E06B">game film</em> review</h1>
-<p style="margin: 24px 0 0; font-size: 19px; color: #B4BDB6; max-width: 32rem">Pick a time that works. I'll review a few of your team's sales calls and show you exactly where deals are slipping. No pitch unless you want one.</p>
-
-<div style="margin-top: 40px; border-top: 1px solid #24302A">
-<div style="display: flex; gap: 20px; padding: 22px 0; border-bottom: 1px solid #24302A">
-<div style="flex: 0 0 40px; font-family: 'Instrument Serif', serif; font-size: 30px; line-height: 1; color: #A6E06B">I.</div>
-<div><div style="font-weight: 700">Before the call</div><div style="margin-top: 4px; font-size: 15px; color: #9AA59E">Send 2–3 recorded sales calls, or just walk me through how a typical deal goes.</div></div>
-</div>
-<div style="display: flex; gap: 20px; padding: 22px 0; border-bottom: 1px solid #24302A">
-<div style="flex: 0 0 40px; font-family: 'Instrument Serif', serif; font-size: 30px; line-height: 1; color: #A6E06B">II.</div>
-<div><div style="font-weight: 700">On the call</div><div style="margin-top: 4px; font-size: 15px; color: #9AA59E">I show you where your reps are losing deals: discovery, the gap, objections and the close.</div></div>
-</div>
-<div style="display: flex; gap: 20px; padding: 22px 0; border-bottom: 1px solid #24302A">
-<div style="flex: 0 0 40px; font-family: 'Instrument Serif', serif; font-size: 30px; line-height: 1; color: #A6E06B">III.</div>
-<div><div style="font-weight: 700">You leave with</div><div style="margin-top: 4px; font-size: 15px; color: #9AA59E">The first three things I'd fix, whether we work together or not.</div></div>
-</div>
-</div>
-
-<figure style="margin: 40px 0 0; padding: 24px; background: #161E1A; border-radius: 6px">
-<blockquote style="margin: 0; font-family: 'Instrument Serif', serif; font-size: 22px; line-height: 1.35">"What stands out most is that Eric does not offer generic advice."</blockquote>
-<figcaption style="margin-top: 10px; font-size: 14px; color: #7F8C84"><strong style="color: #EEF2EC">Myles Breck</strong> · Reported to Eric</figcaption>
+<figure class="bquote card" style="margin: 8px 0 0; padding: 22px 24px; transform: rotate(-1deg)">
+<div style="font: 800 40px/0.6 Poppins, sans-serif; color: var(--p)">"</div>
+<blockquote style="margin: 10px 0 0; font-size: 18px; font-weight: 500">What stands out most is that <span style="background: #A6E06B; padding: 0 3px; border-radius: 3px">Eric does not offer generic advice.</span></blockquote>
+<figcaption style="margin-top: 10px; font-size: 14px; color: #5A6056"><strong style="color: #111">Myles Breck</strong> · Reported to Eric</figcaption>
 </figure>
 </div>
 
-<div class="cw-bookcard" style="flex: 1 1 460px; min-width: 0; background: #F4EFE3; color: #18201B; border-radius: 8px; padding: 32px; box-shadow: 0 30px 80px rgba(0,0,0,0.35)"><div style="display: flex; align-items: center; gap: 14px; padding-bottom: 20px; border-bottom: 1px solid #D9D2C1">
-<div style="width: 48px; height: 48px; border-radius: 50%; background: #18201B; color: #F4EFE3; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 22px">EL</div>
-<div>
-<div style="font-size: 14px; color: #4C5A50">Eric Larocque</div>
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Free Game Film Review</div>
+<div class="bcal">
+<div class="cw-bookcard card" style="padding: 28px"><div style="display: flex; align-items: center; gap: 14px; padding-bottom: 18px; border-bottom: 2px solid #111">
+<img src="eric.jpg" alt="Eric Larocque" style="width: 52px; height: 52px; border-radius: 50%; border: 2px solid #111; object-fit: cover; object-position: center top; display: block">
+<div><div style="font-size: 14px; color: #4A4F47">Eric Larocque</div><div style="font: 800 24px/1.15 Poppins, sans-serif">Free Game Film Review</div></div>
+</div><div style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; font-weight: 700">
+<span style="border: 2px solid #111; border-radius: 999px; padding: 4px 10px; background: #EEF6E4">30 min</span><span style="border: 2px solid #111; border-radius: 999px; padding: 4px 10px; background: #EEF6E4">Zoom link sent on booking</span><span style="border: 2px solid #111; border-radius: 999px; padding: 4px 10px; background: #EEF6E4">Pacific Time</span>
+</div><div class="calendly-inline-widget" data-url="https://calendly.com/cultivate-winning/15min?hide_gdpr_banner=1&amp;background_color=ffffff&amp;text_color=111111&amp;primary_color=2f7d45" style="margin-top: 16px; min-width: 280px; height: 720px;"></div>
+<p style="margin: 12px 0 0; text-align: center; font-size: 13px; color: #5A6056">Calendar not loading? <a href="https://calendly.com/cultivate-winning/15min" target="_blank" rel="noopener" style="color: #111; font-weight: 700">Book on Calendly</a></p></div>
+<p class="hand" style="margin: 18px 0 0; text-align: right; font-size: 24px; color: var(--p); transform: rotate(-2deg)">no pitch unless you ask for one ↑</p>
 </div>
-</div><div style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: #4C5A50">
-<span>⏱ 30 min</span><span>Zoom link sent on booking</span><span>Pacific Time</span>
-</div><div class="calendly-inline-widget" data-url="https://calendly.com/cultivate-winning/15min?hide_gdpr_banner=1&amp;background_color=f4efe3&amp;text_color=18201b&amp;primary_color=2f6b3a" style="margin-top: 16px; min-width: 300px; height: 720px;"></div>
-<p style="margin: 12px 0 0; text-align: center; font-size: 13px; color: #6B6A5E">Calendar not loading? <a href="https://calendly.com/cultivate-winning/15min" target="_blank" rel="noopener" style="color: #18201B; font-weight: 700">Book on Calendly</a></p></div>
 
+</div>
 </main>
+
+<footer style="background: #111; color: #C9CFC4; padding: 28px 0; font-size: 14px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<img src="logo.png" alt="Cultivate Winning" style="height: 34px; width: auto; display: block">
+<span>Questions first? eric@cultivatewinning.com</span>
+</div>
+</footer>
+
 </div>
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 </body>

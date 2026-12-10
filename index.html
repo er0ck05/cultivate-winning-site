@@ -3,777 +3,377 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cultivate Winning: Sales Coaching</title>
-<meta name="description" content="Sales coaching for owner-led teams. Your reps learn to find the pain, show the gap and close on the first call.">
+<title>Cultivate Winning: bold test</title>
+<meta name="description" content="Sales coaching for teams that already have the leads. Your reps learn to find the pain, show the gap and close on the first call.">
 <link rel="icon" type="image/png" href="favicon.png">
-<meta property="og:title" content="Cultivate Winning: Sales Coaching">
-<meta property="og:description" content="Sales coaching for owner-led teams. Your reps learn to find the pain, show the gap and close on the first call.">
+<meta property="og:title" content="Cultivate Winning: bold test">
+<meta property="og:description" content="Sales coaching for teams that already have the leads. Your reps learn to find the pain, show the gap and close on the first call.">
 <meta property="og:image" content="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;family=Caveat:wght@600;700&amp;display=swap">
 <style>
-body{margin:0;background:#0F1512}
-a{color:#EEF2EC}a:hover{color:#FFFFFF}
-@keyframes cwUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-.cw-up{animation:cwUp .9s cubic-bezier(.2,.7,.2,1) both}
-.cw-d1{animation-delay:.12s}.cw-d2{animation-delay:.24s}.cw-d3{animation-delay:.4s}
-.cw-root a{transition:transform .2s ease,filter .2s ease}
-.cw-root a:hover{transform:translateY(-1px);filter:brightness(1.06)}
-.cw-fade{transition:opacity .6s ease,transform .6s ease,background-color .6s ease}
-.cw-bar{transition:width 1s cubic-bezier(.2,.7,.2,1)}
-.cw-case{transition:border-color .25s ease,transform .25s ease}
-.cw-case:hover{border-color:#3E5A48 !important;transform:translateY(-3px)}
-.cw-ball{position:absolute;left:0;top:0;width:13px;height:13px;border-radius:50%;background:#18201B;offset-rotate:0deg;opacity:0;animation-duration:7s,7s;animation-timing-function:linear,linear;animation-iteration-count:infinite,infinite;animation-fill-mode:both,both}
-@keyframes cwTravel{0%{offset-distance:0%}70%,100%{offset-distance:100%}}
-@keyframes cwL1{0%{opacity:0;background-color:#18201B}4%{opacity:1}15%{background-color:#18201B}19%{background-color:#C8553D}64%{opacity:.85}72%,100%{opacity:0;background-color:#C8553D}}
-@keyframes cwL2{0%{opacity:0;background-color:#18201B}4%{opacity:1}29%{background-color:#18201B}33%{background-color:#C8553D}64%{opacity:.85}72%,100%{opacity:0;background-color:#C8553D}}
-@keyframes cwL3{0%{opacity:0;background-color:#18201B}4%{opacity:1}43%{background-color:#18201B}47%{background-color:#C8553D}64%{opacity:.85}72%,100%{opacity:0;background-color:#C8553D}}
-@keyframes cwKeep{0%{opacity:0;background-color:#18201B;box-shadow:0 0 0 0 rgba(47,107,58,0)}4%{opacity:1}66%{background-color:#18201B;box-shadow:0 0 0 0 rgba(47,107,58,.55)}72%{background-color:#2F6B3A}82%{box-shadow:0 0 0 12px rgba(47,107,58,0)}92%{opacity:1;background-color:#2F6B3A}100%{opacity:0;background-color:#2F6B3A}}
-@supports (animation-timeline: view()){
-.cw-reveal{animation:cwUp linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+body{margin:0;background:#F6F8F1}
+a{color:#111}a:hover{color:#000}
+.bt h1,.bt h2,.bt h3{font-family:Poppins,system-ui,sans-serif;font-weight:800;letter-spacing:-0.02em;margin:0;color:#111}
+.bt .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.bt .pill{display:inline-block;font:700 12px/1 'DM Sans',sans-serif;letter-spacing:.04em;text-transform:uppercase;background:#A6E06B;color:#111;border:2px solid #111;border-radius:999px;padding:7px 14px;box-shadow:3px 3px 0 #111}
+.bt .card{background:#fff;border:2px solid #111;border-radius:10px;box-shadow:6px 6px 0 #111}
+.bt .btn{display:inline-block;font:700 16px/1 'DM Sans',sans-serif;text-decoration:none;border:2px solid #111;border-radius:10px;padding:15px 22px;box-shadow:4px 4px 0 #111;transition:transform .15s ease,box-shadow .15s ease}
+.bt .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #111}
+.bt .hl{background:#A6E06B;padding:0 3px;border-radius:3px}
+.bt .hand{font-family:Caveat,cursive;font-weight:700}
+.bt .sec{padding:96px 0;border-top:2px solid #111}
+.bt .head{text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:48px}
+.bt .head h2{font-size:48px;line-height:1.05}
+.bt .head p{margin:0;font-size:18px;color:#4A4F47}
+.bt .check{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4}
+.bt .check svg{flex:none;margin-top:1px}
+.bt details{border:2px solid #111;border-radius:10px;background:#fff;box-shadow:4px 4px 0 #111}
+.bt summary{cursor:pointer;list-style:none;padding:20px 22px;font:700 17px/1.3 'DM Sans',sans-serif;display:flex;justify-content:space-between;gap:16px}
+.bt summary::-webkit-details-marker{display:none}
+.bt details[open] summary span{transform:rotate(45deg)}
+.bt summary span{transition:transform .2s ease;font-size:22px;line-height:1}
+.bt .nl{color:#fff;text-decoration:none;padding:6px 2px;border-bottom:2px solid transparent}
+.bt .nl:hover{color:#fff;border-bottom-color:#A6E06B}
+.bt .ml{color:#111;text-decoration:none;font-weight:700;padding:12px 12px;border-radius:8px}
+.bt .ml:hover{background:#EEF6E4}
+@media (max-width:980px){.bt .navlinks{gap:16px !important;font-size:14px !important}}
+@media (max-width:860px){
+.bt .navlinks,.bt .navbtn{display:none !important}
+.bt .navmenu{display:block !important}
+.bt .navmenu summary{display:flex !important}
+.bt .grid3,.bt .grid2,.bt .story,.bt .steps,.bt .magnet{grid-template-columns:minmax(0,1fr) !important}
+.bt .head h2{font-size:34px}
+.bt .hero h1{font-size:40px !important}
+.bt .sec{padding:64px 0}
+.bt .stats{gap:24px !important}
+.bt .steps .line{display:none}
+.bt .flow{grid-template-columns:minmax(0,1fr) !important;gap:16px !important;padding-left:28px}
+.bt .fline{left:22px !important;right:auto !important;top:20px !important;bottom:20px;border-top:0 !important;border-left:3px dashed #111}
+.bt .fstep{display:grid !important;grid-template-columns:48px minmax(0,1fr);column-gap:16px;row-gap:6px !important}
+.bt .fstep>div:first-child{grid-row:span 3;flex-direction:column;justify-content:flex-start !important}
+.bt .fstep>div:first-child>span:last-child{display:none}
 }
-@media (max-width: 700px){
-.cw-navlink{display:none}
-.cw-root [style*="padding: 112px 24px"],.cw-root [style*="padding: 120px 24px"],.cw-root [style*="padding: 140px 24px"],.cw-root [style*="padding: 72px 24px 120px"]{padding-top:64px !important;padding-bottom:64px !important}
-.cw-root [style*="margin: 112px 0 0"]{margin-top:56px !important}
-.cw-root header{padding-top:18px !important;padding-bottom:18px !important}
-.cw-root header img{height:38px !important}
-.cw-pipe{zoom:.6}
-.cw-pipecard{padding:20px 10px 18px !important}
-.cw-guar{padding:24px !important}
-.cw-film{transform:none !important;padding:20px !important}
-}
-@media (max-width: 400px){.cw-pipe{zoom:.54}}
-@media (prefers-reduced-motion: reduce){.cw-root *{animation:none !important;transition:none !important}}
-
-/* sticky top banner */
-.cw-topbar{position:sticky;top:0;z-index:1000;background:#0F1512;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-[id]{scroll-margin-top:120px}
-  .cw-wrap { max-width: 1200px; margin: 0 auto; padding: 120px 24px; }
-  .cw-eyebrow { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: rgb(166,224,107); margin: 0 0 18px; }
-  .cw-h2 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: clamp(38px, 5vw, 56px); line-height: 1.02; letter-spacing: -.015em; margin: 0 0 20px; }
-  .cw-h2 em { font-style: italic; color: rgb(166,224,107); }
-  .cw-body { font-family: Manrope, system-ui, sans-serif; font-size: 17px; line-height: 1.6; }
-
-  /* ---- Who it's for (dark) ---- */
-  .cw-who { background: rgb(15,21,18); color: rgb(238,242,236); }
-  .cw-who .cw-body { color: rgba(238,242,236,.72); max-width: 620px; }
-  .cw-who-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 48px; }
-  .cw-who-card { border: 1px solid rgba(238,242,236,.14); border-radius: 14px; padding: 28px; }
-  .cw-who-card h3 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 28px; margin: 0 0 8px; color: rgb(238,242,236); }
-  .cw-who-card p { margin: 0; color: rgba(238,242,236,.68); font-size: 15px; }
-  .cw-fit { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
-  .cw-fit > div { border-radius: 14px; padding: 28px; }
-  .cw-fit .yes { background: rgba(166,224,107,.1); border: 1px solid rgba(166,224,107,.35); }
-  .cw-fit .no  { border: 1px dashed rgba(238,242,236,.2); }
-  .cw-fit h4 { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 400; margin: 0 0 14px; }
-  .cw-fit .yes h4 { color: rgb(166,224,107); }
-  .cw-fit .no h4 { color: rgba(238,242,236,.55); }
-  .cw-fit ul { margin: 0; padding-left: 18px; color: rgba(238,242,236,.82); font-size: 15px; line-height: 1.9; }
-
-  /* ---- About (cream) ---- */
-  .cw-about { background: rgb(244,239,227); color: rgb(24,32,27); }
-  .cw-about .cw-eyebrow { color: rgb(76,90,80); }
-  .cw-about .cw-h2 em { color: rgb(60,120,40); }
-  .cw-about-grid { display: grid; grid-template-columns: 440px 1fr; gap: 64px; align-items: center; }
-  .cw-photo { aspect-ratio: 1320/1451; border-radius: 18px; background: rgb(226,219,201); overflow: hidden; display: flex; align-items: center; justify-content: center; color: rgb(76,90,80); font-family: "JetBrains Mono", monospace; font-size: 12px; text-align: center; }
-  .cw-photo img { width: 100%; height: 100%; object-fit: cover; }
-  .cw-about .cw-body { color: rgb(76,90,80); }
-  .cw-about .cw-body p { margin: 0 0 16px; }
-  .cw-about-stats { display: flex; gap: 40px; margin: 32px 0; padding-top: 28px; border-top: 1px solid rgba(24,32,27,.12); flex-wrap: wrap; }
-  .cw-about-stats b { display: block; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 40px; line-height: 1; color: rgb(24,32,27); }
-  .cw-about-stats span { font-size: 14px; color: rgb(76,90,80); }
-  .cw-link { display: inline-flex; align-items: center; gap: 10px; font-family: Manrope, sans-serif; font-weight: 700; font-size: 16px; color: rgb(24,32,27); text-decoration: none; border-bottom: 2px solid rgb(166,224,107); padding-bottom: 2px; }
-
-  /* ---- FAQ (dark) ---- */
-  .cw-faq { background: rgb(15,21,18); color: rgb(238,242,236); border-bottom: 1px solid rgba(238,242,236,.1); }
-  .cw-faq-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 72px; }
-  .cw-faq .cw-body { color: rgba(238,242,236,.68); }
-  .cw-faq details { border-top: 1px solid rgba(238,242,236,.14); }
-  .cw-faq details:last-child { border-bottom: 1px solid rgba(238,242,236,.14); }
-  .cw-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 0; font-family: Manrope, sans-serif; font-weight: 600; font-size: 18px; }
-  .cw-faq summary::-webkit-details-marker { display: none; }
-  .cw-faq summary::after { content: "+"; font-family: "JetBrains Mono", monospace; font-size: 22px; color: rgb(166,224,107); transition: transform .2s; flex-shrink: 0; }
-  .cw-faq details[open] summary::after { transform: rotate(45deg); }
-  .cw-faq details p { margin: 0 0 24px; max-width: 640px; color: rgba(238,242,236,.7); font-family: Manrope, sans-serif; font-size: 16px; line-height: 1.65; }
-
-  /* ---- Footer ---- */
-  .cw-footer { background: rgb(10,15,12); color: rgba(238,242,236,.7); font-family: Manrope, sans-serif; font-size: 15px; }
-  .cw-footer-top { max-width: 1200px; margin: 0 auto; padding: 72px 24px 48px; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 48px; }
-  .cw-footer img.cw-flogo { height: 48px; width: auto; margin-bottom: 16px; }
-  .cw-footer h4 { font-family: "JetBrains Mono", monospace; font-weight: 400; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: rgb(166,224,107); margin: 0 0 16px; }
-  .cw-footer ul { list-style: none; margin: 0; padding: 0; line-height: 2.1; }
-  .cw-footer a { color: rgba(238,242,236,.8); text-decoration: none; }
-  .cw-footer a:hover { color: rgb(166,224,107); }
-  .cw-social { display: flex; gap: 12px; margin-top: 20px; }
-  .cw-social a { width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(238,242,236,.2); display: flex; align-items: center; justify-content: center; transition: all .2s; }
-  .cw-social a:hover { background: rgb(166,224,107); border-color: rgb(166,224,107); }
-  .cw-social a:hover svg { fill: rgb(15,21,18); }
-  .cw-social svg { width: 18px; height: 18px; fill: rgb(238,242,236); }
-  .cw-footer-bottom { max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid rgba(238,242,236,.1); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: rgba(238,242,236,.5); }
-
-  /* ---- Mobile floating button ---- */
-  .cw-mobile-cta { display: none; }
-  .cw-burger { display: none; width: 44px; height: 44px; align-items: center; justify-content: center; flex-direction: column; gap: 5px; background: none; border: 1px solid #24302A; border-radius: 10px; cursor: pointer; padding: 0; }
-  .cw-burger span { display: block; width: 20px; height: 2px; background: #EEF2EC; border-radius: 2px; transition: transform .25s, opacity .25s; }
-  header.cw-open .cw-burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-  header.cw-open .cw-burger span:nth-child(2) { opacity: 0; }
-  header.cw-open .cw-burger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-  @media (max-width: 700px) {
-    .cw-wrap { padding: 80px 20px; }
-    .cw-fit, .cw-about-grid, .cw-faq-grid, .cw-footer-top { grid-template-columns: 1fr; gap: 32px; }
-    .cw-about-grid .cw-photo { max-width: 100%; }
-    .cw-mobile-cta { display: flex; position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 999; justify-content: center; padding: 16px; border-radius: 999px; background: rgb(166,224,107); color: rgb(15,21,18); font-family: Manrope, sans-serif; font-weight: 700; font-size: 16px; text-decoration: none; box-shadow: 0 8px 28px rgba(0,0,0,.35); transform: translateY(120px); transition: transform .3s; }
-    .cw-mobile-cta.show { transform: none; }
-    /* hide the menu links on phones; logo + floating button do the work */
-    .cw-burger { display: flex !important; }
-    .cw-root header nav { display: none !important; }
-    .cw-root header.cw-open nav { display: flex !important; flex-direction: column !important; align-items: stretch !important; gap: 0 !important; width: 100%; padding: 4px 0 8px; }
-    .cw-root header.cw-open .cw-navlink { display: block !important; font-size: 18px !important; color: #EEF2EC !important; padding: 14px 0; border-bottom: 1px solid #24302A; }
-    .cw-root header.cw-open nav a:last-child { margin-top: 16px; text-align: center; }
-    [id] { scroll-margin-top: 84px; }
-  }
+.bt .rec{animation:bt-rec 1.6s ease-in-out infinite}
+@keyframes bt-rec{50%{opacity:.25}}
+@media (max-width:1240px){.bt .filmnote{display:none}}
+.bt .ticker{animation:bt-tick 32s linear infinite}
+.bt .ticker:hover{animation-play-state:paused}
+@keyframes bt-tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.bt *{transition:none !important}.bt .ticker{animation:none}}
 </style>
 
 </head>
 <body>
-<div class="cw-root" style="background: #0F1512; color: #EEF2EC; font-family: Manrope, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+<div class="bt" style="--p: #2F7D45; background: #F6F8F1; color: #111; font-family: 'DM Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
-<div class="cw-topbar">
-<header style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<a href="index.html" style="display: flex; align-items: center"><img src="logo.png" alt="Cultivate Winning" style="height: 56px; width: auto; display: block"></a>
-<button class="cw-burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-<nav id="cw-menu" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 17px; font-weight: 600">
-<a href="#program" class="cw-navlink" style="color: #9AA59E; text-decoration: none">The program</a>
-<a href="case-studies.html" class="cw-navlink" style="color: #9AA59E; text-decoration: none">Case studies</a>
-<a href="#pricing" class="cw-navlink" style="color: #9AA59E; text-decoration: none">Pricing</a>
-<a href="#how" class="cw-navlink" style="color: #9AA59E; text-decoration: none">How it works</a>
-<a href="book.html" style="color: #0F1512; background: #A6E06B; text-decoration: none; font-weight: 700; padding: 11px 20px; border-radius: 999px">Free game film review</a>
+<header style="position: sticky; top: 0; z-index: 10; background: var(--p); border-bottom: 2px solid #111">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 14px; padding-bottom: 14px">
+<a href="index.html" style="display: flex; align-items: center"><img src="logo.png" alt="Cultivate Winning" style="height: 44px; width: auto; display: block"></a>
+<nav class="navlinks" aria-label="Main" style="display: flex; flex: 1; gap: 22px; margin-left: 12px; font-weight: 700; font-size: 15px">
+<a class="nl" href="#story">Story</a>
+<a class="nl" href="#testimonials">Testimonials</a>
+<a class="nl" href="#results">Results</a>
+<a class="nl" href="#process">Process</a>
+<a class="nl" href="#pricing">Pricing</a>
+<a class="nl" href="#faq">FAQ</a>
 </nav>
+<a class="btn navbtn" href="book.html" style="background: #fff; color: #111; padding: 11px 16px; font-size: 15px">Book a free review</a>
+<details class="navmenu" style="display: none; position: relative; border: 0; box-shadow: none; background: transparent">
+<summary aria-label="Open menu" style="padding: 0; width: 46px; height: 46px; align-items: center; justify-content: center; background: #fff; border: 2px solid #111; border-radius: 10px; box-shadow: 3px 3px 0 #111"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary>
+<div style="position: absolute; right: 0; top: 58px; width: 240px; background: #fff; border: 2px solid #111; border-radius: 12px; box-shadow: 6px 6px 0 #111; padding: 10px; display: flex; flex-direction: column">
+<a class="ml" href="#story">Story</a><a class="ml" href="#testimonials">Testimonials</a><a class="ml" href="#results">Results</a><a class="ml" href="#process">Process</a><a class="ml" href="#pricing">Pricing</a><a class="ml" href="#faq">FAQ</a>
+<a class="btn" href="book.html" style="margin-top: 8px; background: var(--p); color: #fff; text-align: center">Book a free review</a>
+</div>
+</details>
+</div>
 </header>
-</div>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 120px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div style="flex: 1 1 480px; min-width: 0">
-<p class="cw-up" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.06em; color: #A6E06B">SALES COACHING FOR OWNER-LED TEAMS</p>
-<h1 class="cw-up cw-d1" style="margin: 20px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(48px, 6.6vw, 88px); line-height: 0.98; letter-spacing: -0.02em">Your reps don't need more leads. They need <em style="color: #A6E06B">better calls.</em></h1>
-<p class="cw-up cw-d2" style="margin: 28px 0 0; font-size: 19px; color: #B4BDB6; max-width: 34rem">I watch your team's sales calls like game film, find exactly where deals slip, then coach every rep until they close on the first call. The process I built at my last company closed $50K deals in one conversation.</p>
-<div class="cw-up cw-d3" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
-<a href="book.html" style="background: #A6E06B; color: #0F1512; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 26px; border-radius: 999px">Get your free game film review</a>
-
+<section class="hero" style="background: var(--p); border-bottom: 2px solid #111; padding: 72px 0 88px; text-align: center; color: #fff">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; gap: 26px">
+<span class="pill" style="background: #fff; transform: rotate(-2deg)">Sales coaching for teams that already have the leads</span>
+<h1 style="color: #fff; font-size: 64px; line-height: 1.08; max-width: 860px">Your reps don't need more leads. They need
+<span style="display: inline-block; background: #A6E06B; color: #111; border: 2px solid #111; border-radius: 12px; padding: 0 16px; box-shadow: 5px 5px 0 #111; transform: rotate(-1.5deg); margin: 6px 0">better calls.</span></h1>
+<p style="margin: 0; max-width: 620px; font-size: 19px; color: #F1F5EC">I watch your team's sales calls like game film, find exactly where deals slip, then coach every rep until they close on the first call. The process I built at my last company closed $50K deals in one conversation.</p>
+<div class="stats" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 4px">
+<div style="background: #fff; color: #111; border: 2px solid #111; border-radius: 10px; box-shadow: 4px 4px 0 #111; padding: 10px 16px; text-align: left; transform: rotate(-2deg)"><div style="font: 800 28px/1 Poppins, sans-serif">$18M+</div><div style="font-size: 13px; font-weight: 500; color: #3A4236; margin-top: 4px">in revenue growth I led</div></div>
+<div style="background: #A6E06B; color: #111; border: 2px solid #111; border-radius: 10px; box-shadow: 4px 4px 0 #111; padding: 10px 16px; text-align: left"><div style="font: 800 28px/1 Poppins, sans-serif">17% → 38%</div><div style="font-size: 13px; font-weight: 500; color: #2A3326; margin-top: 4px">team close rate, more than doubled</div></div>
+<div style="background: #fff; color: #111; border: 2px solid #111; border-radius: 10px; box-shadow: 4px 4px 0 #111; padding: 10px 16px; text-align: left; transform: rotate(2deg)"><div style="font: 800 28px/1 Poppins, sans-serif">$50K</div><div style="font-size: 13px; font-weight: 500; color: #3A4236; margin-top: 4px">deals closed on the first call</div></div>
 </div>
-</div>
-
-<div class="cw-up cw-d2 cw-film" style="flex: 1 1 440px; min-width: 0; background: #F4EFE3; color: #18201B; border-radius: 6px; padding: 28px; box-shadow: 0 30px 80px rgba(0,0,0,0.35); transform: rotate(-0.6deg)">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-bottom: 1px solid #D9D2C1; padding-bottom: 14px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px">Game film</div>
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #6B6A5E">SAMPLE · DISCOVERY CALL</div>
-</div>
-
-<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #E4DDCC">
-<div style="flex: 0 0 44px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8676; padding-top: 2px">0:42</div>
-<div style="flex: 1 1 auto; min-width: 0">
-<div style="font-size: 15px; line-height: 1.5"><strong style="font-weight: 700">Rep:</strong> So let me walk you through our packages…</div>
-<div class="cw-fade" style="margin-top: 8px; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 18px; line-height: 1.3; color: #B4442C; opacity: 1; transform: translateX(0px)">Pitched before asking a single question.</div>
-</div>
-</div>
-
-<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #E4DDCC">
-<div style="flex: 0 0 44px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8676; padding-top: 2px">1:15</div>
-<div style="flex: 1 1 auto; min-width: 0">
-<div style="font-size: 15px; line-height: 1.5"><strong style="font-weight: 700">Buyer:</strong> We mostly lose jobs to cheaper quotes.</div>
-<div class="cw-fade" style="margin-top: 8px; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 18px; line-height: 1.3; color: #2F6B3A; opacity: 1; transform: translateX(0px)">There’s the pain. Dig in here.</div>
-</div>
-</div>
-
-<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #E4DDCC">
-<div style="flex: 0 0 44px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8676; padding-top: 2px">1:20</div>
-<div style="flex: 1 1 auto; min-width: 0">
-<div style="font-size: 15px; line-height: 1.5"><strong style="font-weight: 700">Rep:</strong> Our pricing is really competitive.</div>
-<div class="cw-fade" style="margin-top: 8px; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 18px; line-height: 1.3; color: #B4442C; opacity: 1; transform: translateX(0px)">Defended price instead of asking what it costs them.</div>
-</div>
-</div>
-
-<div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #E4DDCC">
-<div style="flex: 0 0 44px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8676; padding-top: 2px">3:05</div>
-<div style="flex: 1 1 auto; min-width: 0">
-<div style="font-size: 15px; line-height: 1.5"><strong style="font-weight: 700">Buyer:</strong> Let me think about it.</div>
-<div class="cw-fade" style="margin-top: 8px; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 18px; line-height: 1.3; color: #B4442C; opacity: 1; transform: translateX(0px)">Never asked for the decision.</div>
-</div>
-</div>
-
-<div style="margin-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px">
-<div style="font-size: 14px; color: #4C5A50">Coach's fix for next call</div>
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #18201B; color: #F4EFE3; padding: 6px 10px; border-radius: 999px">3 pain questions before pitching</div>
+<div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: center">
+<a class="btn" href="book.html" style="background: #fff; color: #111">Get your free game film review</a>
+<span class="hand" style="font-size: 26px; color: #fff; transform: rotate(-3deg)">← free, 30 min, no pitch</span>
 </div>
 </div>
 </section>
 
-<section style="background: #F4EFE3; color: #18201B">
-<div style="max-width: 1200px; margin: 0 auto; padding: 112px 24px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div style="flex: 1 1 400px; min-width: 0">
-<h2 class="cw-reveal" style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(38px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.015em">Where your deals actually leak</h2>
-<p class="cw-reveal" style="margin: 20px 0 0; font-size: 18px; color: #4C5A50; max-width: 30rem">Most teams don't have a lead problem. They have a conversation problem. Out of every 10 calls, here's what usually happens before I start coaching.</p>
+<section aria-label="Sound familiar?" style="background: #111; color: #fff; padding: 20px 0; overflow: hidden">
+<div class="ticker" style="display: flex; width: max-content; font-weight: 700; font-size: 17px; white-space: nowrap">
+<div style="display: flex; align-items: center; gap: 28px; padding-right: 28px">
+<span style="color: #A6E06B">Sound familiar?</span>
+<span>No time to coach your reps</span><span style="color: #A6E06B">✦</span>
+<span>Sales numbers up one month, down the next</span><span style="color: #A6E06B">✦</span>
+<span>One rep closes, the rest don't</span><span style="color: #A6E06B">✦</span>
+<span>Too many "let me think about it"s</span><span style="color: #A6E06B">✦</span>
+<span>Losing deals on price</span><span style="color: #A6E06B">✦</span>
+<span>Quotes going cold</span><span style="color: #A6E06B">✦</span>
+<span>New hires take months to ramp</span><span style="color: #A6E06B">✦</span>
+<span>You still close the big deals yourself</span><span style="color: #A6E06B">✦</span>
 </div>
-<div class="cw-reveal cw-pipecard" style="flex: 1 1 560px; min-width: 0; background: #FBF8F1; border: 1px solid #E4DDCC; border-radius: 10px; padding: 28px 24px 24px; box-shadow: 0 24px 60px rgba(24,32,27,0.08); overflow: hidden">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: #8A8676">THE LEAKY PIPELINE</div>
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: #8A8676">ILLUSTRATIVE</div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 28px; padding-right: 28px">
+<span style="color: #A6E06B">Sound familiar?</span>
+<span>No time to coach your reps</span><span style="color: #A6E06B">✦</span>
+<span>Sales numbers up one month, down the next</span><span style="color: #A6E06B">✦</span>
+<span>One rep closes, the rest don't</span><span style="color: #A6E06B">✦</span>
+<span>Too many "let me think about it"s</span><span style="color: #A6E06B">✦</span>
+<span>Losing deals on price</span><span style="color: #A6E06B">✦</span>
+<span>Quotes going cold</span><span style="color: #A6E06B">✦</span>
+<span>New hires take months to ramp</span><span style="color: #A6E06B">✦</span>
+<span>You still close the big deals yourself</span><span style="color: #A6E06B">✦</span>
 </div>
-<div class="cw-pipe" style="position: relative; width: 520px; max-width: none; height: 570px; margin: 20px auto 0">
-
-<div style="position: absolute; left: 300px; top: 0px; width: 2px; height: 120px; background: #18201B; border-radius: 1px"></div>
-
-<div style="position: absolute; left: 400px; top: 0px; width: 2px; height: 120px; background: #18201B; border-radius: 1px"></div>
-
-<div style="position: absolute; left: 300px; top: 154px; width: 2px; height: 81px; background: #18201B; border-radius: 1px"></div>
-
-<div style="position: absolute; left: 400px; top: 154px; width: 2px; height: 81px; background: #18201B; border-radius: 1px"></div>
-
-<div style="position: absolute; left: 300px; top: 269px; width: 2px; height: 81px; background: #18201B; border-radius: 1px"></div>
-
-<div style="position: absolute; left: 400px; top: 269px; width: 2px; height: 81px; background: #18201B; border-radius: 1px"></div>
-
-<div style="position: absolute; left: 300px; top: 384px; width: 2px; height: 121px; background: #18201B; border-radius: 1px"></div>
-
-<div style="position: absolute; left: 400px; top: 384px; width: 2px; height: 121px; background: #18201B; border-radius: 1px"></div>
-
-<div style="position: absolute; left: 300px; top: 503px; width: 102px; height: 2px; background: #18201B"></div>
-<div style="position: absolute; left: 302px; top: 452px; width: 98px; height: 51px; background: #E6EFDB"></div>
-
-<div style="position: absolute; left: 302px; top: 120px; width: 98px; height: 0; border-top: 1.5px dashed #C8553D; opacity: 0.6"></div>
-<div style="position: absolute; left: 0; top: 112px; width: 270px; text-align: right">
-<div style="display: flex; justify-content: flex-end; align-items: baseline; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C8553D">−5</span><span style="font-family: 'Instrument Serif', serif; font-size: 40px; line-height: 1">5</span></div>
-<div style="font-size: 13px; font-weight: 600; color: #4C5A50">rep found the actual pain</div>
 </div>
+</section>
 
-<div style="position: absolute; left: 302px; top: 235px; width: 98px; height: 0; border-top: 1.5px dashed #C8553D; opacity: 0.6"></div>
-<div style="position: absolute; left: 0; top: 227px; width: 270px; text-align: right">
-<div style="display: flex; justify-content: flex-end; align-items: baseline; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C8553D">−2</span><span style="font-family: 'Instrument Serif', serif; font-size: 40px; line-height: 1">3</span></div>
-<div style="font-size: 13px; font-weight: 600; color: #4C5A50">buyer saw what it’s costing them</div>
+<section id="film" style="padding: 72px 0 88px; border-bottom: 2px solid #111">
+<div class="wrap">
+<div class="head" style="margin-bottom: 40px"><span class="pill">Game film</span><h2>Here's what that sounds like on a call</h2><p>A typical discovery call, broken down the way I review your team's.</p></div>
+<div style="position: relative; max-width: 780px; margin: 0 auto">
+<div class="card" style="padding: 0; overflow: hidden">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 26px; border-bottom: 2px solid #111; background: #fff">
+<div style="display: flex; align-items: center; gap: 10px"><span class="rec" style="width: 12px; height: 12px; border-radius: 50%; background: #D93025; border: 2px solid #111"></span><h3 style="font-size: 24px; white-space: nowrap">Game film</h3></div>
+<span style="font-size: 13px; font-weight: 700; color: #4A4F47">Sample · discovery call</span>
 </div>
-
-<div style="position: absolute; left: 302px; top: 350px; width: 98px; height: 0; border-top: 1.5px dashed #C8553D; opacity: 0.6"></div>
-<div style="position: absolute; left: 0; top: 342px; width: 270px; text-align: right">
-<div style="display: flex; justify-content: flex-end; align-items: baseline; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C8553D">−1</span><span style="font-family: 'Instrument Serif', serif; font-size: 40px; line-height: 1">2</span></div>
-<div style="font-size: 13px; font-weight: 600; color: #4C5A50">rep asked for the business</div>
+<div style="display: flex; gap: 20px; padding: 18px 26px; border-bottom: 2px dashed #CFD5C8"><span style="flex: 0 0 42px; font: 700 14px/1.6 'DM Sans', sans-serif; color: #6A7066">0:42</span><div><div><strong>Rep:</strong> So let me walk you through our packages…</div><div style="margin-top: 6px; display: inline-flex; align-items: center; gap: 8px; background: #FDE7E4; border: 2px solid #111; border-radius: 8px; padding: 3px 10px; font-weight: 700; font-size: 15px; color: #8E1B12"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8E1B12" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>Pitched before asking a single question</div></div></div>
+<div style="display: flex; gap: 20px; padding: 18px 26px; border-bottom: 2px dashed #CFD5C8"><span style="flex: 0 0 42px; font: 700 14px/1.6 'DM Sans', sans-serif; color: #6A7066">1:15</span><div><div><strong>Buyer:</strong> We mostly lose jobs to cheaper quotes.</div><div style="margin-top: 6px; display: inline-flex; align-items: center; gap: 8px; background: #A6E06B; border: 2px solid #111; border-radius: 8px; padding: 3px 10px; font-weight: 700; font-size: 15px; color: #111"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>There's the pain. Dig in here.</div></div></div>
+<div style="display: flex; gap: 20px; padding: 18px 26px; border-bottom: 2px dashed #CFD5C8"><span style="flex: 0 0 42px; font: 700 14px/1.6 'DM Sans', sans-serif; color: #6A7066">1:20</span><div><div><strong>Rep:</strong> Our pricing is really competitive.</div><div style="margin-top: 6px; display: inline-flex; align-items: center; gap: 8px; background: #FDE7E4; border: 2px solid #111; border-radius: 8px; padding: 3px 10px; font-weight: 700; font-size: 15px; color: #8E1B12"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8E1B12" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>Defended price instead of asking what it costs them</div></div></div>
+<div style="display: flex; gap: 20px; padding: 18px 26px; border-bottom: 2px solid #111"><span style="flex: 0 0 42px; font: 700 14px/1.6 'DM Sans', sans-serif; color: #6A7066">3:05</span><div><div><strong>Buyer:</strong> Let me think about it.</div><div style="margin-top: 6px; display: inline-flex; align-items: center; gap: 8px; background: #FDE7E4; border: 2px solid #111; border-radius: 8px; padding: 3px 10px; font-weight: 700; font-size: 15px; color: #8E1B12"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8E1B12" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>Never asked for the decision</div></div></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 26px; background: var(--p); color: #fff">
+<span style="font-weight: 700">Coach's fix for the next call</span>
+<span style="background: #fff; color: #111; border: 2px solid #111; border-radius: 999px; box-shadow: 3px 3px 0 #111; padding: 6px 14px; font-weight: 700; font-size: 15px">3 pain questions before pitching</span>
 </div>
-
-<div style="position: absolute; left: 0; top: -6px; width: 270px; text-align: right">
-<div style="font-family: 'Instrument Serif', serif; font-size: 40px; line-height: 1">10</div>
-<div style="font-size: 13px; font-weight: 600; color: #4C5A50">sales calls go in</div>
 </div>
-<div style="position: absolute; left: 0; top: 452px; width: 270px; text-align: right">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #2F6B3A; padding-top: 14px">THE CLOSE →</div>
+<span class="hand filmnote" style="position: absolute; right: -210px; bottom: 6px; width: 190px; font-size: 25px; line-height: 1.1; color: var(--p); transform: rotate(-4deg)">← one fix like this can swing a close rate</span>
 </div>
-<div style="position: absolute; left: 232px; top: 548px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #C8553D">LOST</div>
-<div style="position: absolute; left: 438px; top: 548px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #C8553D">LOST</div>
-
-<div class="cw-ball" style="offset-path: path('M 318 -14 L 318 120 C 318 148 244 132 244 190 L 244 545'); animation-name: cwTravel, cwL1; animation-delay: 0.00s, 0.00s"></div>
-
-<div class="cw-ball" style="offset-path: path('M 384 -14 L 384 120 C 384 148 441 132 441 190 L 441 545'); animation-name: cwTravel, cwL1; animation-delay: 0.68s, 0.68s"></div>
-
-<div class="cw-ball" style="offset-path: path('M 334 -14 L 334 120 C 334 148 262 132 262 190 L 262 545'); animation-name: cwTravel, cwL1; animation-delay: 1.36s, 1.36s"></div>
-
-<div class="cw-ball" style="offset-path: path('M 372 -14 L 372 120 C 372 148 450 132 450 190 L 450 545'); animation-name: cwTravel, cwL1; animation-delay: 2.04s, 2.04s"></div>
-
-<div class="cw-ball" style="offset-path: path('M 326 -14 L 326 120 C 326 148 253 132 253 190 L 253 545'); animation-name: cwTravel, cwL1; animation-delay: 3.06s, 3.06s"></div>
-
-<div class="cw-ball" style="offset-path: path('M 360 -14 L 360 235 C 360 263 432 247 432 305 L 432 545'); animation-name: cwTravel, cwL2; animation-delay: 1.02s, 1.02s"></div>
-
-<div class="cw-ball" style="offset-path: path('M 344 -14 L 344 235 C 344 263 244 247 244 305 L 244 545'); animation-name: cwTravel, cwL2; animation-delay: 2.72s, 2.72s"></div>
-
-<div class="cw-ball" style="offset-path: path('M 378 -14 L 378 350 C 378 378 441 362 441 420 L 441 545'); animation-name: cwTravel, cwL3; animation-delay: 1.70s, 1.70s"></div>
-
-<div class="cw-ball" style="offset-path: path('M 342 -14 L 342 490'); animation-name: cwTravel, cwKeep; animation-delay: 0.34s, 0.34s"></div>
-
-<div class="cw-ball" style="offset-path: path('M 362 -14 L 362 490'); animation-name: cwTravel, cwKeep; animation-delay: 2.38s, 2.38s"></div>
-
+<div style="display: flex; justify-content: center; margin-top: 44px"><a class="btn" href="book.html" style="background: var(--p); color: #fff">Get your team's calls reviewed, free</a></div>
 </div>
-<div style="margin-top: 8px; padding-top: 18px; border-top: 1px solid #EDE6D6; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline">
-<span style="font-family: 'Instrument Serif', serif; font-size: 34px; line-height: 1; color: #C8553D">8 of 10</span>
-<span style="font-size: 15px; color: #4C5A50">conversations end without anyone asking for the business.</span>
+</section>
+
+<section id="story" style="padding: 64px 0 96px">
+<div class="wrap">
+<div class="head"><span class="pill">Story</span><h2>I've sat in the seat your reps are in</h2><p>Seven years. One moving company. $9M to $27M.</p></div>
+<div class="story" style="display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 56px; align-items: center">
+<div style="width: 100%; max-width: 340px; justify-self: center; background: #fff; border: 2px solid #111; border-radius: 12px; box-shadow: 8px 8px 0 #111; padding: 10px; transform: rotate(-2deg)"><img src="eric.jpg" alt="Eric Larocque" style="width: 100%; height: auto; aspect-ratio: 1320 / 1451; object-fit: cover; object-position: center top; display: block; border-radius: 6px; border: 2px solid #111"></div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0">Hey, Eric here. I spent seven years leading sales at a Western Canadian moving and storage company, growing it from $9M to $27M. I didn't do it by finding more leads. I did it by fixing what happened on the calls we already had.</p>
+<p style="margin: 0">Most teams I talk to are in the same spot: plenty of leads, but too many calls end with "let me think about it." Usually it's a few fixable things. Reps pitch before they find the pain, defend price instead of showing what the problem costs, or never actually ask for the business.</p>
+<p style="margin: 0">The process I built closed $50K deals in a single conversation and took our close rate from 17% to 38%. Now I bring it to other sales teams, from my base in Kelowna.</p>
+<div><div class="hand" style="font-size: 38px; line-height: 1">Eric Larocque</div><div style="font-size: 14px; color: #5A6056">Founder &amp; coach · Cultivate Winning</div></div>
 </div>
 </div>
 </div>
 </section>
 
-<section class="cw-who" id="who">
-  <div class="cw-wrap">
-    <p class="cw-eyebrow">Who it's for</p>
-    <h2 class="cw-h2">Owner-led teams that <em>already have the leads.</em></h2>
-    <p class="cw-body">I work with founders and owners running a sales team of 3 to 15 reps, where the calls are happening but too many end with "let me think about it."</p>
-
-    <div class="cw-who-grid">
-      <div class="cw-who-card"><h3>Home &amp; field services</h3><p>Moving, storage, waste, trades. Quotes, in-home visits and price objections.</p></div>
-      <div class="cw-who-card"><h3>B2B services</h3><p>Small teams selling to other businesses, where one rep's close rate moves the whole year.</p></div>
-      <div class="cw-who-card"><h3>SaaS &amp; startups</h3><p>Early sales teams that need a repeatable process before they hire more reps.</p></div>
-    </div>
-
-    <div class="cw-fit">
-      <div class="yes">
-        <h4>A good fit if</h4>
-        <ul>
-          <li>You have 3–15 people selling, including you</li>
-          <li>Leads are coming in, but close rates are flat</li>
-          <li>You can record calls, or are willing to start</li>
-          <li>You want your team closing without you on every deal</li>
-        </ul>
-      </div>
-      <div class="no">
-        <h4>Probably not a fit if</h4>
-        <ul>
-          <li>You don't have leads yet and need lead generation</li>
-          <li>You want a script handed over, not coaching</li>
-          <li>Your reps won't make time for weekly sessions</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="program" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px">
-<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between">
-<h2 class="cw-reveal" style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(38px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.015em; max-width: 14ch">The One-Call Close <em style="color: #A6E06B">Program</em></h2>
-<p class="cw-reveal" style="margin: 0; font-size: 18px; color: #B4BDB6; max-width: 26rem">90 days inside your team. Four pieces that work together.</p>
-</div>
-<div style="margin-top: 56px; border-top: 1px solid #24302A">
-<div class="cw-reveal" style="display: flex; flex-wrap: wrap; gap: 12px 40px; padding: 32px 0; border-bottom: 1px solid #24302A">
-<div style="flex: 0 0 80px; font-family: 'Instrument Serif', serif; font-size: 44px; line-height: 1; color: #A6E06B">I.</div>
-<h3 style="flex: 1 1 260px; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">A playbook built from your calls</h3>
-<p style="flex: 2 1 360px; margin: 0; color: #B4BDB6">Discovery questions, gap selling, objection handling and the close, written around what your buyers actually say. No generic scripts.</p>
-</div>
-<div class="cw-reveal" style="display: flex; flex-wrap: wrap; gap: 12px 40px; padding: 32px 0; border-bottom: 1px solid #24302A">
-<div style="flex: 0 0 80px; font-family: 'Instrument Serif', serif; font-size: 44px; line-height: 1; color: #A6E06B">II.</div>
-<h3 style="flex: 1 1 260px; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Weekly team training</h3>
-<p style="flex: 2 1 360px; margin: 0; color: #B4BDB6">One session a week on the skill that moves your numbers most, using your own recorded calls as the material.</p>
-</div>
-<div class="cw-reveal" style="display: flex; flex-wrap: wrap; gap: 12px 40px; padding: 32px 0; border-bottom: 1px solid #24302A">
-<div style="flex: 0 0 80px; font-family: 'Instrument Serif', serif; font-size: 44px; line-height: 1; color: #A6E06B">III.</div>
-<h3 style="flex: 1 1 260px; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">1-on-1s and game film</h3>
-<p style="flex: 2 1 360px; margin: 0; color: #B4BDB6">Every rep gets one-on-one time with me, with specific fixes from their own calls. Not theory, their actual conversations.</p>
-</div>
-<div class="cw-reveal" style="display: flex; flex-wrap: wrap; gap: 12px 40px; padding: 32px 0; border-bottom: 1px solid #24302A">
-<div style="flex: 0 0 80px; font-family: 'Instrument Serif', serif; font-size: 44px; line-height: 1; color: #A6E06B">IV.</div>
-<h3 style="flex: 1 1 260px; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">AI practice between sessions</h3>
-<p style="flex: 2 1 360px; margin: 0; color: #B4BDB6">I set up AI roleplay and call scoring for your team, so reps rehearse tough buyers before they're on a live call.</p>
-</div>
-</div>
-<p class="cw-reveal" style="margin: 28px 0 0; font-size: 15px; color: #7F8C84">Also available once we're working together: hiring systems and talent pipelines, sales manager coaching, team culture.</p>
-</section>
-
-<section id="proof" style="border-top: 1px solid #24302A">
-<div style="max-width: 1200px; margin: 0 auto; padding: 120px 24px">
-<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between">
-<div>
-<p class="cw-reveal" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.06em; color: #A6E06B">TRACK RECORD</p>
-<h2 class="cw-reveal" style="margin: 14px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(38px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.015em">Real teams. <em style="color: #A6E06B">Real numbers.</em></h2>
-</div>
-<p class="cw-reveal" style="margin: 0; font-size: 18px; color: #B4BDB6; max-width: 26rem">Four teams, four industries. Company names kept private, results kept real.</p>
-</div>
-
-<div class="cw-reveal" style="margin-top: 48px; display: flex; flex-wrap: wrap; border-top: 1px solid #24302A; border-bottom: 1px solid #24302A">
-<div style="flex: 1 1 220px; padding: 28px 24px 28px 0"><div style="font-family: 'Instrument Serif', serif; font-size: clamp(48px, 5.4vw, 72px); line-height: 1">3X</div><div style="margin-top: 8px; font-size: 15px; color: #B4BDB6">revenue growth, $9M to $27M</div></div>
-<div style="flex: 1 1 220px; padding: 28px 24px 28px 0"><div style="font-family: 'Instrument Serif', serif; font-size: clamp(48px, 5.4vw, 72px); line-height: 1">5X</div><div style="margin-top: 8px; font-size: 15px; color: #B4BDB6">MRR growth in 12 months</div></div>
-<div style="flex: 1 1 220px; padding: 28px 24px 28px 0"><div style="font-family: 'Instrument Serif', serif; font-size: clamp(48px, 5.4vw, 72px); line-height: 1">80%</div><div style="margin-top: 8px; font-size: 15px; color: #B4BDB6">rep retention vs. 40–60% industry</div></div>
-<div style="flex: 1 1 220px; padding: 28px 0"><div style="font-family: 'Instrument Serif', serif; font-size: clamp(48px, 5.4vw, 72px); line-height: 1">30+</div><div style="margin-top: 8px; font-size: 15px; color: #B4BDB6">reps promoted into leadership</div></div>
-</div>
-
-<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px">
-
-<a class="cw-reveal cw-case" href="case-studies.html" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px; text-decoration: none; color: #EEF2EC; background: #131B17; border: 1px solid #24302A; border-radius: 6px; padding: 32px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: baseline">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #A6E06B">7-YEAR TRANSFORMATION</div>
-<div style="font-size: 13px; color: #7F8C84">Western Canada</div>
-</div>
-<div>
-<div style="font-size: 15px; font-weight: 600; color: #B4BDB6">Moving &amp; storage company · 20–25 reps</div>
-<div style="margin-top: 6px; font-family: 'Instrument Serif', serif; font-size: clamp(44px, 5vw, 64px); line-height: 1">$9M → $27M</div>
-<div style="margin-top: 6px; font-size: 15px; color: #9AA59E">annual revenue over seven years</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 1px; background: #24302A; border: 1px solid #24302A; border-radius: 4px; overflow: hidden">
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">17% → 38%</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">close rate</div>
-</div>
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">80%</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">rep retention</div>
-</div>
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">30+</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">promoted to leadership</div>
-</div>
-
-</div>
-<div style="font-weight: 600; font-size: 15px">Read the case study <span style="color: #A6E06B">→</span></div>
-</a>
-
-<a class="cw-reveal cw-case" href="case-studies.html" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px; text-decoration: none; color: #EEF2EC; background: #131B17; border: 1px solid #24302A; border-radius: 6px; padding: 32px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: baseline">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #A6E06B">12-MONTH SCALE</div>
-<div style="font-size: 13px; color: #7F8C84">Acquired</div>
-</div>
-<div>
-<div style="font-size: 15px; font-weight: 600; color: #B4BDB6">Early-stage SaaS startup · small sales team</div>
-<div style="margin-top: 6px; font-family: 'Instrument Serif', serif; font-size: clamp(44px, 5vw, 64px); line-height: 1">$30K → $150K</div>
-<div style="margin-top: 6px; font-size: 15px; color: #9AA59E">monthly recurring revenue in 12 months</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 1px; background: #24302A; border: 1px solid #24302A; border-radius: 4px; overflow: hidden">
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">5X</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">MRR growth</div>
-</div>
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Acquired</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">company exit</div>
-</div>
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Weekly</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">coaching cadence</div>
-</div>
-
-</div>
-<div style="font-weight: 600; font-size: 15px">Read the case study <span style="color: #A6E06B">→</span></div>
-</a>
-
-<a class="cw-reveal cw-case" href="case-studies.html" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px; text-decoration: none; color: #EEF2EC; background: #131B17; border: 1px solid #24302A; border-radius: 6px; padding: 32px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: baseline">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #A6E06B">12-WEEK SPRINT</div>
-<div style="font-size: 13px; color: #7F8C84">20 years in business</div>
-</div>
-<div>
-<div style="font-size: 15px; font-weight: 600; color: #B4BDB6">Family-owned waste management company</div>
-<div style="margin-top: 6px; font-family: 'Instrument Serif', serif; font-size: clamp(44px, 5vw, 64px); line-height: 1">$300K</div>
-<div style="margin-top: 6px; font-size: 15px; color: #9AA59E">new business in 12 weeks</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 1px; background: #24302A; border: 1px solid #24302A; border-radius: 4px; overflow: hidden">
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">0 → 1</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">outbound team built</div>
-</div>
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">~$25K</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">new business per week</div>
-</div>
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">Hybrid</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">Sandler + Gap Selling</div>
-</div>
-
-</div>
-<div style="font-weight: 600; font-size: 15px">Read the case study <span style="color: #A6E06B">→</span></div>
-</a>
-
-<a class="cw-reveal cw-case" href="case-studies.html" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px; text-decoration: none; color: #EEF2EC; background: #131B17; border: 1px solid #24302A; border-radius: 6px; padding: 32px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: baseline">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #A6E06B">90-DAY TURNAROUND</div>
-<div style="font-size: 13px; color: #7F8C84">Owner-led</div>
-</div>
-<div>
-<div style="font-size: 15px; font-weight: 600; color: #B4BDB6">Small B2B sales team · 3 reps</div>
-<div style="margin-top: 6px; font-family: 'Instrument Serif', serif; font-size: clamp(44px, 5vw, 64px); line-height: 1">$120K</div>
-<div style="margin-top: 6px; font-size: 15px; color: #9AA59E">added revenue in 90 days</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 1px; background: #24302A; border: 1px solid #24302A; border-radius: 4px; overflow: hidden">
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">23% → 29%</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">close rate</div>
-</div>
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">40% → 90%</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">follow-up adherence</div>
-</div>
-
-<div style="flex: 1 1 120px; background: #131B17; padding: 14px 16px">
-<div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1">~$40K</div>
-<div style="margin-top: 4px; font-size: 12px; color: #9AA59E">added per month</div>
-</div>
-
-</div>
-<div style="font-weight: 600; font-size: 15px">Read the case study <span style="color: #A6E06B">→</span></div>
-</a>
-
-</div>
-
-<figure class="cw-reveal" style="margin: 96px 0 0; max-width: 980px">
-<blockquote style="margin: 0; font-family: 'Instrument Serif', serif; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.2; letter-spacing: -0.01em">"After finishing university, I joined with little knowledge in the sales world. Eric taught me the mindset and habits required to be successful. Using what he taught me, <em style="color: #A6E06B">I made my way to the top of the team.</em>"</blockquote>
-<figcaption style="margin-top: 20px; font-size: 15px; color: #9AA59E"><strong style="color: #EEF2EC">Connor Glennon</strong> · Reported to Eric for 2 years</figcaption>
+<section id="testimonials" class="sec">
+<div class="wrap">
+<div class="head"><span class="pill">Testimonials</span><h2>What people are saying</h2><p>From reps I've led and owners I've coached.</p></div>
+<div class="grid2" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<figure class="card" style="margin: 0; padding: 28px">
+<div style="font: 800 44px/0.6 Poppins, sans-serif; color: var(--p)">"</div>
+<blockquote style="margin: 12px 0 0">After finishing university, I joined with little knowledge in the sales world. Eric taught me the mindset and habits required to be successful. Using what he taught me, <span class="hl">I made my way to the top of the team.</span></blockquote>
+<figcaption style="margin-top: 18px; display: flex; gap: 12px; align-items: center"><span style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; background: #A6E06B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">CG</span><span><strong style="display: block; font-size: 15px">Connor Glennon</strong><span style="font-size: 13px; color: #5A6056">Reported to Eric for 2 years</span></span></figcaption>
 </figure>
-
-<div style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 40px 48px">
-<figure class="cw-reveal" style="flex: 1 1 320px; margin: 0; border-top: 1px solid #24302A; padding-top: 24px">
-<blockquote style="margin: 0; font-size: 16px; color: #C8D0CA">"He quickly identifies gaps in process, messaging, and pipeline management, then implements practical solutions that drive measurable results. Eric does not offer generic advice."</blockquote>
-<figcaption style="margin-top: 14px; font-size: 14px; color: #7F8C84"><strong style="color: #EEF2EC">Myles Breck</strong> · Reported to Eric</figcaption>
+<figure class="card" style="margin: 0; padding: 28px">
+<div style="font: 800 44px/0.6 Poppins, sans-serif; color: var(--p)">"</div>
+<blockquote style="margin: 12px 0 0">For anyone trying to build a sales team, <span class="hl">Eric is the guy for you.</span> It is very rare that you find an individual who can teach you how to build the best sales teams through encouragement and guidance.</blockquote>
+<figcaption style="margin-top: 18px; display: flex; gap: 12px; align-items: center"><span style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; background: #A6E06B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">CS</span><span><strong style="display: block; font-size: 15px">Calum Sproat-Panabaker</strong><span style="font-size: 13px; color: #5A6056">Client</span></span></figcaption>
 </figure>
-<figure class="cw-reveal" style="flex: 1 1 320px; margin: 0; border-top: 1px solid #24302A; padding-top: 24px">
-<blockquote style="margin: 0; font-size: 16px; color: #C8D0CA">"For anyone trying to build a sales team, Eric is the guy for you. It is very rare that you find an individual who can teach you how to build the best sales teams through encouragement and guidance."</blockquote>
-<figcaption style="margin-top: 14px; font-size: 14px; color: #7F8C84"><strong style="color: #EEF2EC">Calum Sproat-Panabaker</strong> · Client</figcaption>
-</figure>
-<figure class="cw-reveal" style="flex: 1 1 320px; margin: 0; border-top: 1px solid #24302A; padding-top: 24px">
-<blockquote style="margin: 0; font-size: 16px; color: #C8D0CA">"Since taking over the team, he's provided true direction, true accountability, and made the team a pleasure to work with. He sets realistic targets but also expects results."</blockquote>
-<figcaption style="margin-top: 14px; font-size: 14px; color: #7F8C84"><strong style="color: #EEF2EC">Martin Bevington</strong> · Reported to Eric</figcaption>
-</figure>
-<figure class="cw-reveal" style="flex: 1 1 320px; margin: 0; border-top: 1px solid #24302A; padding-top: 24px">
-<blockquote style="margin: 0; font-size: 16px; color: #C8D0CA">"Eric is an excellent sales leader. He kept me motivated and driven to push through the challenges with sales at a start-up. An incredible depth of sales knowledge and leadership ability."</blockquote>
-<figcaption style="margin-top: 14px; font-size: 14px; color: #7F8C84"><strong style="color: #EEF2EC">Tim Kilsby</strong> · Key Account Executive</figcaption>
+<figure class="card" style="margin: 0; padding: 28px">
+<div style="font: 800 44px/0.6 Poppins, sans-serif; color: var(--p)">"</div>
+<blockquote style="margin: 12px 0 0">Eric is an excellent sales leader. He kept me motivated and driven to push through the challenges with sales at a start-up. <span class="hl">An incredible depth of sales knowledge</span> and leadership ability.</blockquote>
+<figcaption style="margin-top: 18px; display: flex; gap: 12px; align-items: center"><span style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; background: #A6E06B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">TK</span><span><strong style="display: block; font-size: 15px">Tim Kilsby</strong><span style="font-size: 13px; color: #5A6056">Key Account Executive</span></span></figcaption>
 </figure>
 </div>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<figure class="card" style="margin: 0; padding: 28px">
+<div style="font: 800 44px/0.6 Poppins, sans-serif; color: var(--p)">"</div>
+<blockquote style="margin: 12px 0 0">He quickly identifies gaps in process, messaging, and pipeline management, then implements practical solutions that drive measurable results. <span class="hl">Eric does not offer generic advice.</span></blockquote>
+<figcaption style="margin-top: 18px; display: flex; gap: 12px; align-items: center"><span style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; background: #A6E06B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">MB</span><span><strong style="display: block; font-size: 15px">Myles Breck</strong><span style="font-size: 13px; color: #5A6056">Reported to Eric</span></span></figcaption>
+</figure>
+<figure class="card" style="margin: 0; padding: 28px">
+<div style="font: 800 44px/0.6 Poppins, sans-serif; color: var(--p)">"</div>
+<blockquote style="margin: 12px 0 0">Since taking over the team, he's provided true direction, <span class="hl">true accountability</span>, and made the team a pleasure to work with. He sets realistic targets but also expects results.</blockquote>
+<figcaption style="margin-top: 18px; display: flex; gap: 12px; align-items: center"><span style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; background: #A6E06B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">MB</span><span><strong style="display: block; font-size: 15px">Martin Bevington</strong><span style="font-size: 13px; color: #5A6056">Reported to Eric</span></span></figcaption>
+</figure>
+<div style="display: flex; justify-content: center; align-items: center; gap: 12px; padding-top: 12px">
+<a class="btn" href="book.html" style="background: var(--p); color: #fff">Book a free review</a>
 </div>
-</section>
-
-<section class="cw-about" id="about">
-  <div class="cw-wrap cw-about-grid">
-    <div class="cw-photo"><img src="eric.jpg" alt="Eric Larocque, sales coach at Cultivate Winning" width="1320" height="1451" loading="lazy"></div>
-    <div>
-      <p class="cw-eyebrow">Your coach</p>
-      <h2 class="cw-h2">Hi, I'm Eric. I've <em>sat in the seat</em> your reps are in.</h2>
-      <div class="cw-body">
-        <p>I spent seven years leading sales at a Western Canadian moving and storage company, growing it from $9M to $27M. I didn't do it by finding more leads. I did it by fixing what happened on the calls we already had.</p>
-        <p>The process I built there closed $50K deals in a single conversation and lifted our close rate from 17% to 38%. Now I bring that same process to owner-led teams, from my base in Kelowna.</p>
-      </div>
-      <div class="cw-about-stats">
-        <div><b>3X</b><span>revenue growth</span></div>
-        <div><b>80%</b><span>rep retention</span></div>
-        <div><b>30+</b><span>reps promoted to leaders</span></div>
-      </div>
-      <a class="cw-link" href="https://www.linkedin.com/in/eric-larocque/" target="_blank" rel="noopener">Connect with me on LinkedIn →</a>
-    </div>
-  </div>
-</section>
-
-<section id="pricing" style="border-top: 1px solid #24302A">
-<div style="max-width: 1200px; margin: 0 auto; padding: 120px 24px">
-<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between">
-<h2 class="cw-reveal" style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(38px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.015em">Simple <em style="color: #A6E06B">pricing</em></h2>
-<p class="cw-reveal" style="margin: 0; font-size: 18px; color: #B4BDB6; max-width: 26rem">Start free. If we work together, it costs less than one bad hire.</p>
-</div>
-<div style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
-
-<div class="cw-reveal" style="flex: 1 1 300px; min-width: 0; border: 1px solid #24302A; border-radius: 6px; padding: 32px; display: flex; flex-direction: column">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #9AA59E">START HERE</div>
-<h3 style="margin: 14px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Game film review</h3>
-<div style="margin-top: 18px; font-family: 'Instrument Serif', serif; font-size: 56px; line-height: 1">Free</div>
-<div style="margin-top: 6px; font-size: 14px; color: #7F8C84">30 minutes, one time</div>
-<ul style="margin: 24px 0 0; padding: 0 0 0 18px; color: #C8D0CA; font-size: 15px; display: flex; flex-direction: column; gap: 8px">
-<li>Review of 2–3 recorded sales calls</li>
-<li>Where deals are slipping, and why</li>
-<li>The first three things I'd fix</li>
-</ul>
-<a href="book.html" style="margin-top: auto; padding-top: 28px; color: #EEF2EC; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-color: #3A4A40">Book your review</a>
-</div>
-
-<div class="cw-reveal" style="flex: 1 1 300px; min-width: 0; border: 1px solid #24302A; border-radius: 6px; padding: 32px; display: flex; flex-direction: column">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #9AA59E">OWNER + UP TO 2 REPS</div>
-<h3 style="margin: 14px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Founder coaching</h3>
-<div style="margin-top: 18px; font-family: 'Instrument Serif', serif; font-size: 56px; line-height: 1">$1,500<span style="font-family: Manrope, sans-serif; font-size: 16px; color: #9AA59E"> /month</span></div>
-<div style="margin-top: 6px; font-size: 14px; color: #7F8C84">3-month minimum</div>
-<ul style="margin: 24px 0 0; padding: 0 0 0 18px; color: #C8D0CA; font-size: 15px; display: flex; flex-direction: column; gap: 8px">
-<li>Discovery and closing playbook</li>
-<li>Two coaching sessions a month</li>
-<li>Monthly game film review of your calls</li>
-<li>AI roleplay set up for you and your reps</li>
-</ul>
-<a href="book.html" style="margin-top: auto; padding-top: 28px; color: #EEF2EC; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-color: #3A4A40">Start with a free review</a>
-</div>
-
-<div class="cw-reveal" style="flex: 1 1 300px; min-width: 0; background: #F4EFE3; color: #18201B; border-radius: 6px; padding: 32px; display: flex; flex-direction: column">
-<div style="display: flex; justify-content: space-between; gap: 12px; align-items: center"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #4C5A50">TEAMS OF 3–15 REPS</div><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; background: #18201B; color: #F4EFE3; padding: 4px 10px; border-radius: 999px">FULL PROGRAM</div></div>
-<h3 style="margin: 14px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">One-Call Close Program</h3>
-<div style="margin-top: 18px; font-family: 'Instrument Serif', serif; font-size: 56px; line-height: 1">$2,500<span style="font-family: Manrope, sans-serif; font-size: 16px; color: #4C5A50"> /month</span></div>
-<div style="margin-top: 6px; font-size: 14px; color: #4C5A50">90-day program</div>
-<ul style="margin: 24px 0 0; padding: 0 0 0 18px; font-size: 15px; display: flex; flex-direction: column; gap: 8px">
-<li>Full playbook built from your calls</li>
-<li>Weekly team training</li>
-<li>Monthly 1-on-1 with every rep</li>
-<li>Ongoing game film reviews</li>
-<li>AI roleplay and call scoring</li>
-</ul>
-<a href="book.html" style="margin-top: auto; align-self: flex-start; margin-top: 28px; background: #18201B; color: #F4EFE3; text-decoration: none; font-weight: 700; padding: 14px 22px; border-radius: 999px">Start with a free review</a>
-</div>
-
-</div>
-<div class="cw-reveal" style="margin-top: 16px; border: 1px dashed #3A4A40; border-radius: 6px; padding: 22px 28px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
-<div><strong style="font-weight: 700">Add-ons</strong> <span style="color: #B4BDB6">· Hiring systems and talent pipelines · Sales manager coaching · Team culture</span></div>
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A6E06B">PRICED PER PROJECT</div>
-</div>
-
-<div class="cw-reveal cw-guar" style="margin-top: 56px; border: 1px solid #A6E06B; border-radius: 6px; padding: 40px; display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start">
-<div style="flex: 1 1 380px; min-width: 0">
-<div style="display: flex; align-items: center; gap: 12px">
-<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3 5 6.5v7c0 5.5 3.8 9.6 9 11.5 5.2-1.9 9-6 9-11.5v-7L14 3Z" fill="none" stroke="#A6E06B" stroke-width="2" stroke-linejoin="round"></path><path d="m9.5 14 3 3 6-6" fill="none" stroke="#A6E06B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #A6E06B">THE 90-DAY RESULTS GUARANTEE</div>
-</div>
-<h3 style="margin: 16px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.08; letter-spacing: -0.01em">Your team closes more, or you get your <em style="color: #A6E06B">money back.</em></h3>
-<p style="margin: 16px 0 0; color: #B4BDB6; max-width: 32rem">After 90 days, if your sales team hasn't improved on at least one of these, I'll refund every dollar you paid me.</p>
-</div>
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<div style="flex: 1 1 120px; background: #161E1A; border-radius: 6px; padding: 16px"><div style="font-family: 'Instrument Serif', serif; font-size: 24px">Close rate</div><div style="font-size: 13px; color: #9AA59E">up from your baseline</div></div>
-<div style="flex: 1 1 120px; background: #161E1A; border-radius: 6px; padding: 16px"><div style="font-family: 'Instrument Serif', serif; font-size: 24px">Deals closed</div><div style="font-size: 13px; color: #9AA59E">more than the 90 days before</div></div>
-<div style="flex: 1 1 120px; background: #161E1A; border-radius: 6px; padding: 16px"><div style="font-family: 'Instrument Serif', serif; font-size: 24px">Revenue</div><div style="font-size: 13px; color: #9AA59E">from the team, up from baseline</div></div>
-</div>
-<div style="font-size: 14px; color: #9AA59E"><strong style="color: #EEF2EC">How it's measured:</strong> we set your baseline together in week one from your own CRM or sales numbers. The guarantee applies when your reps attend the sessions and complete their practice.</div>
 </div>
 </div>
 </div>
 </section>
 
-<section id="how" style="background: #F4EFE3; color: #18201B">
-<div style="max-width: 1200px; margin: 0 auto; padding: 120px 24px">
-<h2 class="cw-reveal" style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(38px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.015em">How we start</h2>
-<div style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 40px">
-<div class="cw-reveal" style="flex: 1 1 280px; border-top: 3px solid #18201B; padding-top: 22px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #4C5A50">STEP 1 · FREE · 30 MIN</div>
-<h3 style="margin: 12px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px">Game film review</h3>
-<p style="margin: 8px 0 0; color: #4C5A50">Send me two or three recorded calls. I'll show you exactly where deals are slipping and what I'd fix first.</p>
+<section id="results" class="sec">
+<div class="wrap">
+<div class="head"><span class="pill">Results</span><h2>What changes when the calls change</h2><p>Four teams, four industries. Company names kept private, results kept real.</p></div>
+<div class="grid2" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px">
+<div class="card" style="padding: 28px; position: relative">
+<span class="pill" style="position: absolute; top: -14px; right: 20px">Revenue</span>
+<div style="font-weight: 700">Moving &amp; storage company</div><div style="font-size: 14px; color: #5A6056">20–25 reps · Western Canada · 7 years</div>
+<div style="font: 800 44px/1.1 Poppins, sans-serif; margin-top: 16px">$9M → $27M</div>
+<div>annual revenue in <span class="hl">7 years</span></div>
+<div style="border-top: 2px solid #111; margin-top: 18px; padding-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px"><span><strong>17% → 38%</strong> close rate</span><span><strong>80%</strong> rep retention</span><span><strong>30+</strong> promoted</span></div>
 </div>
-<div class="cw-reveal" style="flex: 1 1 280px; border-top: 3px solid #B9B19E; padding-top: 22px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #4C5A50">STEP 2 · WEEKS 1–2</div>
-<h3 style="margin: 12px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px">Build the playbook</h3>
-<p style="margin: 8px 0 0; color: #4C5A50">Your discovery process, scorecards and AI practice, set up around your buyers.</p>
+<div class="card" style="padding: 28px; position: relative">
+<span class="pill" style="position: absolute; top: -14px; right: 20px">MRR</span>
+<div style="font-weight: 700">Early-stage SaaS startup</div><div style="font-size: 14px; color: #5A6056">Small sales team · acquired</div>
+<div style="font: 800 44px/1.1 Poppins, sans-serif; margin-top: 16px">$30K → $150K</div>
+<div>monthly recurring revenue in <span class="hl">12 months</span></div>
+<div style="border-top: 2px solid #111; margin-top: 18px; padding-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px"><span><strong>5X</strong> MRR growth</span><span><strong>Acquired</strong></span><span><strong>Weekly</strong> coaching</span></div>
 </div>
-<div class="cw-reveal" style="flex: 1 1 280px; border-top: 3px solid #B9B19E; padding-top: 22px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #4C5A50">STEP 3 · 90 DAYS</div>
-<h3 style="margin: 12px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px">Coach until it sticks</h3>
-<p style="margin: 8px 0 0; color: #4C5A50">Weekly training and 1-on-1s until your whole team closes like your best rep.</p>
+<div class="card" style="padding: 28px; position: relative">
+<span class="pill" style="position: absolute; top: -14px; right: 20px">Pipeline</span>
+<div style="font-weight: 700">Family-owned waste management company</div><div style="font-size: 14px; color: #5A6056">20 years in business</div>
+<div style="font: 800 44px/1.1 Poppins, sans-serif; margin-top: 16px">$300K</div>
+<div>new business in <span class="hl">12 weeks</span></div>
+<div style="border-top: 2px solid #111; margin-top: 18px; padding-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px"><span><strong>0 → 1</strong> outbound team</span><span><strong>~$25K</strong> per week</span></div>
 </div>
+<div class="card" style="padding: 28px; position: relative">
+<span class="pill" style="position: absolute; top: -14px; right: 20px">Close rate</span>
+<div style="font-weight: 700">Small B2B sales team</div><div style="font-size: 14px; color: #5A6056">3 reps · owner-led</div>
+<div style="font: 800 44px/1.1 Poppins, sans-serif; margin-top: 16px">$120K</div>
+<div>added revenue in <span class="hl">90 days</span></div>
+<div style="border-top: 2px solid #111; margin-top: 18px; padding-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px"><span><strong>23% → 29%</strong> close rate</span><span><strong>40% → 90%</strong> follow-up</span></div>
+</div>
+</div>
+<div style="display: flex; justify-content: center; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 48px">
+<a class="btn" href="case-studies.html" style="background: var(--p); color: #fff">Read the case studies</a>
+<span class="hand" style="font-size: 26px; color: var(--p); transform: rotate(-2deg)">← taking on 4 teams for January</span>
+</div>
+</div>
+</section>
+
+<section id="process" class="sec">
+<div class="wrap" style="max-width: 1240px">
+<div class="head"><span class="pill">Process</span><h2>How it works</h2><p>From the first call review to a team that closes like your best rep, in 90 days.</p></div>
+<div class="flow" style="position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; align-items: stretch">
+<div class="fline" style="position: absolute; left: 4%; right: 4%; top: 46px; border-top: 3px dashed #111"></div>
+<div class="fstep card" style="position: relative; padding: 22px 20px; background: #fff; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M10 9l5 3-5 3z"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #D7DDD0">1</span></div>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Free · 30 min</span>
+<h3 style="font-size: 20px; line-height: 1.2">Game film review</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">Send 2–3 recorded calls. I show you where deals slip and the first three things I'd fix.</p>
+</div>
+<div class="fstep card" style="position: relative; padding: 22px 20px; background: #fff; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"></path><path d="M8 12h8M8 16h6"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #D7DDD0">2</span></div>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Weeks 1–2</span>
+<h3 style="font-size: 20px; line-height: 1.2">Build the playbook</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">Discovery questions, objection handling and the close, written from your own calls.</p>
+</div>
+<div class="fstep card" style="position: relative; padding: 22px 20px; background: #fff; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #D7DDD0">3</span></div>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Every week</span>
+<h3 style="font-size: 20px; line-height: 1.2">Team training</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">One session a week on the skill that moves your numbers most, using your real calls.</p>
+</div>
+<div class="fstep card" style="position: relative; padding: 22px 20px; background: #fff; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #EEF6E4; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #D7DDD0">4</span></div>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Weeks 2–12</span>
+<h3 style="font-size: 20px; line-height: 1.2">1-on-1s + AI practice</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">Every rep gets fixes from their own calls, then rehearses tough buyers with AI roleplay.</p>
+</div>
+<div class="fstep card" style="position: relative; padding: 22px 20px; background: #A6E06B; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span class="ficon" style="width: 48px; height: 48px; flex: none; border-radius: 50%; border: 2px solid #111; background: #fff; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></span><span style="font: 800 30px/1 Poppins, sans-serif; color: #111">5</span></div>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; background: #111; color: #fff; border-radius: 999px; padding: 4px 10px">Day 90</span>
+<h3 style="font-size: 20px; line-height: 1.2">Results check</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A3326">We compare against your week-one baseline. No improvement, you get your money back.</p>
+</div>
+</div>
+<div style="display: flex; justify-content: center; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 48px">
+<a class="btn" href="book.html" style="background: var(--p); color: #fff">Start with step 1, it's free</a>
+<span class="hand" style="font-size: 26px; color: var(--p); transform: rotate(-2deg)">← about 2 hours a week of your reps' time</span>
 </div>
 </div>
 </section>
 
-<section class="cw-faq" id="faq">
-  <div class="cw-wrap cw-faq-grid">
-    <div>
-      <p class="cw-eyebrow">Questions</p>
-      <h2 class="cw-h2">Before you <em>book.</em></h2>
-      <p class="cw-body">Don't see yours? Ask it on the free review call. That's what it's for.</p>
-    </div>
-    <div>
-      <details><summary>What happens on the free game film review?</summary>
-        <p>You send me two or three recorded sales calls ahead of time. On a 30-minute call, I walk you through where those deals slipped, why, and the first three things I'd fix. You keep the notes either way. No pitch unless you ask for one.</p></details>
-      <details><summary>What if my team doesn't record calls?</summary>
-        <p>That's common, and it's usually the first thing we change. Most phone and video tools can record with a setting switched on. For the free review, even one or two recordings from you is enough to start.</p></details>
-      <details><summary>Do you only work with teams in BC?</summary>
-        <p>No. I'm based in Kelowna, but coaching, training and call reviews all happen online, so I work with teams anywhere in Canada and the US.</p></details>
-      <details><summary>How much of my reps' time does this take?</summary>
-        <p>About two hours a week: one team training session, plus short one-on-ones and AI roleplay practice between calls. It's built around their selling schedule, not on top of it.</p></details>
-      <details><summary>How does the 90-day guarantee work?</summary>
-        <p>In week one we set your baseline from your own CRM or sales numbers. After 90 days, if your team hasn't improved close rate, deals closed or revenue, I refund every dollar. It applies when your reps attend sessions and complete their practice.</p></details>
-      <details><summary>Will this work for my industry?</summary>
-        <p>The teams I've coached sold moving services, waste management, SaaS and B2B services. The fundamentals of discovery, showing the cost of the problem and asking for the decision hold across industries. The playbook gets written around what your buyers actually say.</p></details>
-    </div>
-  </div>
-</section>
-
-<section id="book" style="max-width: 1200px; margin: 0 auto; padding: 140px 24px 120px">
-<h2 class="cw-reveal" style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(48px, 7vw, 96px); line-height: 0.98; letter-spacing: -0.02em; max-width: 13ch">Let's watch the <em style="color: #A6E06B">film.</em></h2>
-<p class="cw-reveal" style="margin: 24px 0 0; font-size: 19px; color: #B4BDB6; max-width: 34rem">Book a free 30-minute game film review of your team's calls. No pitch unless you want one.</p>
-<div class="cw-reveal" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
-<a href="book.html" style="background: #A6E06B; color: #0F1512; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 26px; border-radius: 999px">Book your free review</a>
-
+<section id="pricing" class="sec">
+<div class="wrap">
+<div class="head"><span class="pill">Pricing</span><h2>What it costs</h2><p>Start free. If we work together, it costs less than one bad hire.</p></div>
+<div class="grid3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; align-items: stretch">
+<div class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="font-size: 26px">Game film review</h3><div style="font-size: 14px; color: #5A6056">For any team that wants a second set of eyes</div>
+<div><span style="font: 800 44px/1 Poppins, sans-serif">Free</span><span style="font-size: 14px; color: #5A6056"> / 30 min</span></div>
+<div style="border-top: 2px solid #111; padding-top: 16px; display: flex; flex-direction: column; gap: 10px">
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>Review of 2–3 recorded calls</div>
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>Where deals slip, and why</div>
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>The first three things I'd fix</div>
+</div>
+<a class="btn" href="book.html" style="margin-top: auto; background: #fff; color: #111; text-align: center">Book your review</a>
+</div>
+<div class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px; background: var(--p); color: #fff; position: relative">
+<span class="pill" style="position: absolute; top: -14px; right: 20px">Full program</span>
+<h3 style="font-size: 26px; color: #fff">One-Call Close</h3><div style="font-size: 14px; color: #E3EADC">Teams of 3–8 reps · 90-day program</div>
+<div><span style="font: 800 44px/1 Poppins, sans-serif">$2,500</span><span style="font-size: 14px; color: #E3EADC"> / month</span></div>
+<div style="border-top: 2px solid rgba(255,255,255,.5); padding-top: 16px; display: flex; flex-direction: column; gap: 10px">
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>Full playbook built from your calls</div>
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>Weekly team training</div>
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>Monthly 1-on-1 with every rep</div>
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>Ongoing game film reviews</div>
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>AI roleplay and call scoring</div>
+</div>
+<a class="btn" href="book.html" style="margin-top: auto; background: #fff; color: #111; text-align: center">Start with a free review</a>
+</div>
+<div class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="font-size: 26px">Founder coaching</h3><div style="font-size: 14px; color: #5A6056">Owner plus up to 2 reps · 3-month minimum</div>
+<div><span style="font: 800 44px/1 Poppins, sans-serif">$1,500</span><span style="font-size: 14px; color: #5A6056"> / month</span></div>
+<div style="border-top: 2px solid #111; padding-top: 16px; display: flex; flex-direction: column; gap: 10px">
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>Discovery and closing playbook</div>
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>Two coaching sessions a month</div>
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>Monthly game film review</div>
+<div class="check"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#A6E06B" stroke="#111" stroke-width="2"></circle><path d="M7.5 12.5l3 3 6-6" fill="none" stroke="#111" stroke-width="2.2"></path></svg>AI roleplay set up for you</div>
+</div>
+<a class="btn" href="book.html" style="margin-top: auto; background: #fff; color: #111; text-align: center">Start with a free review</a>
+</div>
+</div>
+<div class="card" style="margin-top: 40px; padding: 28px 32px; background: #A6E06B; display: flex; flex-wrap: wrap; gap: 20px 32px; align-items: center">
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg>
+<div style="flex: 1 1 420px"><h3 style="font-size: 26px">The 90-day results guarantee</h3><p style="margin: 6px 0 0">If your close rate, deals closed or revenue haven't improved from your week-one baseline after 90 days, I refund every dollar. Applies when your reps attend the sessions and do the practice.</p></div>
+</div>
+<p style="margin: 24px 0 0; text-align: center; font-size: 15px; color: #4A4F47"><strong style="color: #111">Add-ons:</strong> hiring systems and talent pipelines · sales manager coaching · team culture. Priced per project.</p>
 </div>
 </section>
 
-<footer class="cw-footer">
-  <div class="cw-footer-top">
-    <div>
-      <img class="cw-flogo" src="logo.png" alt="Cultivate Winning">
-      <p style="margin:0;max-width:320px;">Sales coaching for owner-led teams. Better calls, not more leads.</p>
-      <div class="cw-social">
-        <a href="https://www.linkedin.com/in/eric-larocque/" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-        </a>
-        <a href="mailto:eric@cultivatewinning.com" aria-label="Email">
-          <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg>
-        </a>
-        <a href="book.html" aria-label="Book a call">
-          <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zM7 12h5v5H7z"/></svg>
-        </a>
-      </div>
-    </div>
-    <div>
-      <h4>Site</h4>
-      <ul>
-        <li><a href="#program">The program</a></li>
-        <li><a href="case-studies.html">Case studies</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-        <li><a href="#how">How it works</a></li>
-        <li><a href="#faq">FAQ</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Get in touch</h4>
-      <ul>
-        <li><a href="book.html">Book a free game film review</a></li>
-        <li><a href="mailto:eric@cultivatewinning.com">eric@cultivatewinning.com</a></li>        <li>Kelowna, British Columbia</li>
-      </ul>
-    </div>
-  </div>
-  <div class="cw-footer-bottom">
-    <span>© 2026 Cultivate Winning. All rights reserved.</span>
-    <span>Kelowna, British Columbia</span>  </div>
+<section id="faq" class="sec">
+<div class="wrap" style="max-width: 820px">
+<div class="head"><span class="pill">FAQ</span><h2>Before you book</h2></div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<details><summary>What happens on the free game film review?<span>+</span></summary><p style="margin: 0; padding: 0 22px 20px">You send me two or three recorded sales calls ahead of time. On a 30-minute call, I walk you through where those deals slipped, why, and the first three things I'd fix. You keep the notes either way. No pitch unless you ask for one.</p></details>
+<details><summary>What if my team doesn't record calls?<span>+</span></summary><p style="margin: 0; padding: 0 22px 20px">That's common, and it's usually the first thing we change. Most phone and video tools can record with a setting switched on. For the free review, even one or two recordings is enough to start.</p></details>
+<details><summary>Do you only work with teams in BC?<span>+</span></summary><p style="margin: 0; padding: 0 22px 20px">No. I'm based in Kelowna, but coaching, training and call reviews all happen online, so I work with teams anywhere in Canada and the US.</p></details>
+<details><summary>How much of my reps' time does this take?<span>+</span></summary><p style="margin: 0; padding: 0 22px 20px">About two hours a week: one team training session, plus short one-on-ones and AI roleplay practice between calls.</p></details>
+<details><summary>How does the 90-day guarantee work?<span>+</span></summary><p style="margin: 0; padding: 0 22px 20px">In week one we set your baseline from your own CRM or sales numbers. After 90 days, if your team hasn't improved close rate, deals closed or revenue, I refund every dollar. It applies when your reps attend sessions and complete their practice.</p></details>
+</div>
+</div>
+</section>
+
+<section style="background: var(--p); border-top: 2px solid #111; padding: 96px 0; text-align: center; color: #fff">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; gap: 22px">
+<span class="pill" style="background: #fff">Contact</span>
+<h2 style="font-size: 52px; line-height: 1.05; color: #fff">Let's watch the film</h2>
+<p style="margin: 0; max-width: 540px; font-size: 19px; color: #F1F5EC">Book a free 30-minute review of your team's calls. You'll leave with the first three things I'd fix, whether we work together or not.</p>
+<a class="btn" href="book.html" style="background: #fff; color: #111">Book your free review</a>
+<span style="font-size: 15px; color: #E3EADC">or email eric@cultivatewinning.com</span>
+</div>
+</section>
+
+<footer style="background: #111; color: #C9CFC4; padding: 32px 0; font-size: 14px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<img src="logo.png" alt="Cultivate Winning" style="height: 36px; width: auto; display: block">
+<span>Sales coaching from Kelowna, BC · © 2026 Cultivate Winning</span>
+</div>
 </footer>
 
 </div>
-<script>
-(function () {
-  var notes = Array.prototype.slice.call(document.querySelectorAll('.cw-film .cw-fade'));
-  var reduce = false;
-  try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
-  if (!notes.length || reduce) return;
-  var t = 0;
-  function paint() {
-    notes.forEach(function (n, i) {
-      var on = t >= i * 2 + 1;
-      n.style.opacity = on ? '1' : '0';
-      n.style.transform = on ? 'none' : 'translateX(-10px)';
-    });
-  }
-  paint();
-  setInterval(function () { t = t >= 12 ? 0 : t + 1; paint(); }, 1100);
-})();
-</script>
-<a class="cw-mobile-cta" href="book.html">Book your free game film review</a>
-<script>
-  // Show the floating button after scrolling past the hero; hide it at the final booking section
-  (function () {
-    var btn = document.querySelector('.cw-mobile-cta');
-    var book = document.getElementById('book');
-    function update() {
-      var pastHero = window.scrollY > 600;
-      var atBook = book && book.getBoundingClientRect().top < window.innerHeight * 0.8;
-      btn.classList.toggle('show', pastHero && !atBook);
-    }
-    window.addEventListener('scroll', update, { passive: true });
-    update();
-  })();
-</script>
-<script>
-  // Phone menu: open/close the links from the top banner
-  (function () {
-    var header = document.querySelector('.cw-root header');
-    var btn = document.querySelector('.cw-burger');
-    if (!header || !btn) return;
-    function set(open) {
-      header.classList.toggle('cw-open', open);
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    }
-    btn.addEventListener('click', function () { set(!header.classList.contains('cw-open')); });
-    header.querySelectorAll('nav a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
-  })();
-</script>
+
 </body>
 </html>
