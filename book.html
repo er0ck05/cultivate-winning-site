@@ -271,16 +271,42 @@ a{color:#111}a:hover{color:#000}
 </footer>
 
 </div>
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <script>
 (function () {
   var LINK = 'https://calendly.com/cultivate-winning/15min';
+  var STYLE = 'hide_gdpr_banner=1&hide_event_type_details=1&background_color=ffffff&text_color=111111&primary_color=2f7d45';
   var names = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   var grid = document.getElementById('cw-days'), label = document.getElementById('cw-month');
   var prev = document.getElementById('cw-prev'), next = document.getElementById('cw-next');
   if (!grid || !label) return;
+  var card = grid.closest('.cw-bookcard');
+  var picker = Array.prototype.slice.call(card.children, 2);   // everything under the header and info tags
+  var times = document.createElement('div');
+  times.style.display = 'none';
+  times.innerHTML = '<button type="button" id="cw-back" style="margin-top: 18px; font: 700 15px/1 DM Sans, sans-serif; background: #fff; color: #111; border: 2px solid #111; border-radius: 10px; box-shadow: 3px 3px 0 #111; padding: 10px 14px; cursor: pointer">← Pick another day</button><div id="cw-when" style="margin-top: 14px; font: 800 22px/1.2 Poppins, sans-serif"></div><div id="cw-cal" style="margin-top: 8px; min-width: 280px; height: 700px"></div>';
+  card.appendChild(times);
   var now = new Date(); var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   var offset = 0;
   function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function showTimes(y, m, d) {
+    var q = d ? 'month=' + y + '-' + pad(m + 1) + '&date=' + y + '-' + pad(m + 1) + '-' + pad(d) + '&' : '';
+    var url = LINK + '?' + q + STYLE;
+    document.getElementById('cw-when').textContent = d ? 'Pick a time on ' + names[m] + ' ' + d : 'Pick a day and time';
+    var box = document.getElementById('cw-cal'); box.innerHTML = '';
+    picker.forEach(function (el) { el.style.display = 'none'; });
+    times.style.display = 'block';
+    function go() {
+      if (window.Calendly && window.Calendly.initInlineWidget) { window.Calendly.initInlineWidget({ url: url, parentElement: box }); }
+      else { setTimeout(go, 150); }
+    }
+    go();
+    card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  document.getElementById('cw-back').addEventListener('click', function () {
+    times.style.display = 'none';
+    picker.forEach(function (el) { el.style.display = ''; });
+  });
   function render() {
     var first = new Date(today.getFullYear(), today.getMonth() + offset, 1);
     var y = first.getFullYear(), m = first.getMonth();
@@ -293,11 +319,11 @@ a{color:#111}a:hover{color:#000}
       var open = dow !== 0 && dow !== 6 && dt > today;
       var el;
       if (open) {
-        el = document.createElement('a');
-        el.href = LINK + '?month=' + y + '-' + pad(m + 1) + '&date=' + y + '-' + pad(m + 1) + '-' + pad(dd);
-        el.target = '_blank'; el.rel = 'noopener';
+        el = document.createElement('button');
+        el.type = 'button';
         el.setAttribute('aria-label', 'See times on ' + names[m] + ' ' + dd);
-        el.style.cssText = 'background: #A6E06B; border: 2px solid #111; color: #111';
+        el.style.cssText = 'background: #A6E06B; border: 2px solid #111; color: #111; cursor: pointer; font-family: inherit; width: 100%';
+        (function (y, m, d) { el.addEventListener('click', function () { showTimes(y, m, d); }); })(y, m, dd);
       } else {
         el = document.createElement('div');
         el.style.color = '#B4B9AE';
@@ -310,6 +336,9 @@ a{color:#111}a:hover{color:#000}
   }
   prev.addEventListener('click', function () { if (offset > 0) { offset--; render(); } });
   next.addEventListener('click', function () { if (offset < 2) { offset++; render(); } });
+  var all = card.querySelector('a.btn[href^="' + LINK + '"]');
+  if (all) all.addEventListener('click', function (ev) { ev.preventDefault(); showTimes(); });
+  var note = all && all.nextElementSibling; if (note) note.textContent = 'Pick a day to see open times. You book right here.';
   render();
 })();
 </script>
